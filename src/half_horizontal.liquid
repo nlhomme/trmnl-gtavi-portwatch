@@ -10,7 +10,7 @@
       <span class="label label--small lg:label--base label--gray 1bit:text--black">{{ next_line }}</span>
     </div>
   </div>
-  {% render "pinned", pinned: pinned, lines: 2 %}
+  {% render "pinned", pinned: pinned, lines: 2, og: false %}
   <div class="flex flex--col flex--stretch-x w--full">
     {% render "bar", score: score, milestones: milestones %}
     {% render "milestone_labels", milestones: milestones, names: false %}

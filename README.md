@@ -58,12 +58,12 @@ To set it up by hand instead, create a Private Plugin with the values of `src/se
 
 | Size | Shows |
 |---|---|
-| Full | Everything: score, leader, 4 figures, top 6 markers, bar, 6 milestones; on the TRMNL X also the owner's pinned message |
-| Half horizontal | Score, leader, top-3 average, testers, next milestone, bar, the milestones' percentages (too short for their names); on the TRMNL X also the pinned message (2 lines) |
-| Half vertical | Score, leader, 4 figures, bar, next milestone (too narrow for markers and milestone labels); on the TRMNL X also the pinned message (3 lines) |
+| Full | Everything: score, leader, 4 figures, top 6 markers, bar, 6 milestones; also the owner's pinned message (2 lines on the OG, 3 on the X) |
+| Half horizontal | Score, leader, top-3 average, testers, next milestone, bar, the milestones' percentages (too short for their names); on the TRMNL X only, also the pinned message (2 lines) |
+| Half vertical | Score, leader, 4 figures, bar, next milestone (too narrow for markers and milestone labels); also the pinned message (2 lines on the OG, 3 on the X) |
 | Quadrant | Score, leader, top-3 average, testers, bar, next milestone |
 
-The pinned message is shown only on the TRMNL X, on the Full, Half horizontal and Half vertical views (the OG has no room, and the Quadrant is too small). It is cut to plain text of at most 200 characters (no formatting, links shortened to their host, cut at a word with "…") and clamped to 3 lines on Full and Half vertical, 2 on Half horizontal (one more in portrait), so a long message cannot push the bar off the screen. It disappears when the site hides it. It could only be previewed on TRMNL (test plugin), not rendered locally, so `docs/` has no image of it.
+The pinned message is shown on the Full and Half vertical views of both screens, and on the Half horizontal view of the TRMNL X only (on the OG it is 240 px tall and the milestones would be pushed under the title bar). The Quadrant is too small. It is cut to plain text of at most 200 characters (no formatting, links shortened to their host, cut at a word with "…") and clamped to 2 lines on the OG (3 on the X; 2 on the X's Half horizontal), one more in portrait on the X, so a long message cannot push the bar off the screen. It disappears when the site hides it. The images in `docs/` show the OG with today's message; the X layout was previewed on TRMNL (test plugin) only.
 
 Every size shows, in its title bar, when PortWatch VI last refreshed its data ("Updated 24 Nov, 14:29", in the device owner's time zone).
 

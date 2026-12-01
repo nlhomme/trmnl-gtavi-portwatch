@@ -38,16 +38,17 @@
 {% endtemplate %}
 
 {% comment %}
-  The owner's pinned message, TRMNL X only (hidden lg:flex): the OG has no room. build-data.mjs already shortens it to plain
-  text of at most 200 characters; data-clamp-* cuts it to `lines` lines (one more in portrait) with an ellipsis whatever
-  the font, so a long message never pushes the bar off the screen. Used by Full, Half horizontal and Half vertical;
-  Quadrant is too small. Shown only when the site shows a pinned message.
+  The owner's pinned message. build-data.mjs already shortens it to plain text of at most 200 characters; data-clamp-*
+  cuts it to `og_lines` lines on the OG and `lines` on the X (one more in portrait) with an ellipsis whatever the font,
+  so a long message never pushes the bar off the screen. Used by Full and Half vertical on both screens, and by Half
+  horizontal on the X only (it passes og: false: at 240 px tall the OG has no room, the milestones would be pushed
+  under the title bar). Quadrant is too small. Shown only when the site shows a pinned message.
 {% endcomment %}
 {% template pinned %}
 {% if pinned %}
-<div class="hidden lg:flex flex--col flex--left gap--xsmall p--2 outline w--full">
+<div class="{% if og == false %}hidden lg:flex{% else %}flex{% endif %} flex--col flex--left gap--xsmall p--2 outline w--full">
   <span class="label label--small lg:label--base label--gray 1bit:text--black">PINNED · {{ pinned.name }}</span>
-  <span class="description lg:description--large" data-clamp-lg="{{ lines }}" data-clamp-lg-portrait="{{ lines | plus: 1 }}">{{ pinned.text }}</span>
+  <span class="description lg:description--large" data-clamp="{{ og_lines }}" data-clamp-lg="{{ lines }}" data-clamp-lg-portrait="{{ lines | plus: 1 }}">{{ pinned.text }}</span>
 </div>
 {% endif %}
 {% endtemplate %}

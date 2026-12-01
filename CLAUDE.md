@@ -55,7 +55,7 @@ Never commit a state where the documentation is known to be out of date.
 
 So whenever a field is added, renamed or removed in `build-data.mjs`, update every template that reads it, `check-drift.mjs` if it checks it, and the README table, in the same change.
 
-The four views do not share one layout: each is designed for its size (`half_vertical` and `quadrant` are too narrow for the six milestone labels and markers, so they show "Next: …" instead; the pinned message is on the TRMNL X only, in Full, Half horizontal and Half vertical; the OG and the Quadrant have no room for it). A change to what the panel shows must still be carried to every view where it fits; when it does not fit a size, say so in that view's comment or the README.
+The four views do not share one layout: each is designed for its size (`half_vertical` and `quadrant` are too narrow for the six milestone labels and markers, so they show "Next: …" instead; the pinned message is in Full and Half vertical on both screens and in Half horizontal on the X only; the Quadrant and the OG's Half horizontal have no room for it). A change to what the panel shows must still be carried to every view where it fits; when it does not fit a size, say so in that view's comment or the README.
 
 ## Rule: our ranking must match the site's
 

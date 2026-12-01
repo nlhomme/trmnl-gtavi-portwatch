@@ -1,7 +1,7 @@
 // Builds data/trmnl.json from PortWatch VI's public data (run by .github/workflows/build-data.yml):
 //   https://portwatch-vi.xyz/data/community.json  the PortWatch Lab's scores (what the site's headline shows)
 //   https://portwatch-vi.xyz/data/tracker.json    only its `nukedBuilds` list (builds taken off GitHub leave the bar at once)
-//   https://portwatch-vi.xyz/data/pinned.json     the owner's pinned message (shown on the TRMNL X: Full, Half horizontal, Half vertical)
+//   https://portwatch-vi.xyz/data/pinned.json     the owner's pinned message (shown on Full and Half vertical, and on the X's Half horizontal)
 // TRMNL polls the small output instead of those files, which can go over TRMNL's polling size limit.
 import { writeFileSync } from 'node:fs';
 
