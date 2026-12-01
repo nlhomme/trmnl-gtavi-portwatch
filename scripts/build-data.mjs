@@ -1,6 +1,7 @@
 // Builds data/trmnl.json from PortWatch VI's public data (run by .github/workflows/build-data.yml):
 //   https://portwatch-vi.xyz/data/community.json  the PortWatch Lab's scores (what the site's headline shows)
 //   https://portwatch-vi.xyz/data/tracker.json    only its `nukedBuilds` list (builds taken off GitHub leave the bar at once)
+//   https://portwatch-vi.xyz/data/pinned.json     the owner's pinned message (shown on the TRMNL X: Full, Half horizontal, Half vertical)
 // TRMNL polls the small output instead of those files, which can go over TRMNL's polling size limit.
 import { writeFileSync } from 'node:fs';
 
@@ -33,7 +34,17 @@ function modeOf(b, mode) {
   return { name: b.name, score, testers, reached: (full ? full.lab.reached : playable ? 'playable' : null) || 'loads' };
 }
 
-export function transform(community, tracker) {
+// The pinned message (assets/js/pinned.js: up to 500 characters, **bold**, links, line breaks, optional GIF and call-out) as one
+// short plain-text line for the e-ink screen: no markup, links reduced to their host, cut at a word to PINNED_CHARS. null = nothing to show.
+const PINNED_CHARS = 200;
+function pinnedLine(p) {
+  if (!p || typeof p !== 'object') throw new Error('pinned.json format changed?');
+  const text = String(p.text ?? '').replaceAll('**', '').replace(/https:\/\/(?:www\.)?([^\s/<>"']+)[^\s<>"']*/g, '$1').replace(/\s+/g, ' ').trim();
+  if (p.show === false || !text) return null;
+  const cut = text.length > PINNED_CHARS ? `${text.slice(0, PINNED_CHARS).replace(/\s+\S*$/, '')}…` : text;
+  return { name: String(p.name || '4lwayz').slice(0, 40), text: cut, updated: p.updated ?? null };
+}
+export function transform(community, tracker, pinned) {
   if (!community?.builds || !Array.isArray(tracker?.nukedBuilds)) throw new Error('community.json or tracker.json format changed?');
   const nuked = new Set(tracker.nukedBuilds.map((n) => n.lab).filter(Boolean));
   const ranked = Object.entries(community.builds)
@@ -73,6 +84,7 @@ export function transform(community, tracker) {
       state: i <= furthest ? 'reached' : i === furthest + 1 ? 'next' : 'todo',
     })),
     markers,
+    pinned: pinnedLine(pinned), // the owner's pinned message, or null
   };
 }
 if (import.meta.url === `file://${process.argv[1]}`) {
@@ -81,5 +93,5 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
     return res.json();
   };
-  writeFileSync(new URL('../data/trmnl.json', import.meta.url), JSON.stringify(transform(await get('data/community.json'), await get('data/tracker.json')), null, 1) + '\n');
+  writeFileSync(new URL('../data/trmnl.json', import.meta.url), JSON.stringify(transform(await get('data/community.json'), await get('data/tracker.json'), await get('data/pinned.json')), null, 1) + '\n');
 }

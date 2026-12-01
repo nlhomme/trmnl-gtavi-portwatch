@@ -37,6 +37,20 @@
 </svg>
 {% endtemplate %}
 
+{% comment %}
+  The owner's pinned message, TRMNL X only (hidden lg:flex): the OG has no room. build-data.mjs already shortens it to plain
+  text of at most 200 characters; data-clamp-* cuts it to `lines` lines (one more in portrait) with an ellipsis whatever
+  the font, so a long message never pushes the bar off the screen. Used by Full, Half horizontal and Half vertical;
+  Quadrant is too small. Shown only when the site shows a pinned message.
+{% endcomment %}
+{% template pinned %}
+{% if pinned %}
+<div class="hidden lg:flex flex--col flex--left gap--xsmall p--2 outline w--full">
+  <span class="label label--small lg:label--base label--gray 1bit:text--black">PINNED · {{ pinned.name }}</span>
+  <span class="description lg:description--large" data-clamp-lg="{{ lines }}" data-clamp-lg-portrait="{{ lines | plus: 1 }}">{{ pinned.text }}</span>
+</div>
+{% endif %}
+{% endtemplate %}
 {% template bar %}
 <div class="relative w--full h--6 lg:h--10 rounded--full bg--gray-70">
   <div class="absolute top--0 left--0 h--full rounded--full bg--black w--[{{ score | round }}cqw]"></div>

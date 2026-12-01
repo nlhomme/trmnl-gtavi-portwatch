@@ -1,6 +1,6 @@
 // Fails if build-data.mjs's copy of the site's rules disagrees with the site's live code
 // (the maintainer may change them). Run before publishing data/trmnl.json.
-// It compares: the milestones (scoring.js), LADDER_SHARE and LAB_MIN_TESTERS, and which builds count (modeCounts in lab-engine.js).
+// It compares: whether a pinned message is shown, the milestones (scoring.js), LADDER_SHARE and LAB_MIN_TESTERS, and which builds count (modeCounts in lab-engine.js).
 import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -13,6 +13,7 @@ const get = async (path) => {
 };
 const community = JSON.parse(await get('data/community.json'));
 const tracker = JSON.parse(await get('data/tracker.json'));
+const pinned = JSON.parse(await get('data/pinned.json'));
 // ponytail: lab-engine.js imports its sibling modules, so the three files go to a temp dir (as ES modules) and are imported from there.
 const dir = mkdtempSync(join(tmpdir(), 'portwatch-'));
 writeFileSync(join(dir, 'package.json'), '{"type":"module"}');
@@ -39,4 +40,5 @@ const scores = Object.entries(community.builds)
 assert.equal(ours.builds, scores.length, 'builds ranked');
 assert.equal(ours.score, scores[0], 'score');
 assert.deepEqual(ours.markers.map((m) => m.score).sort((a, b) => a - b), scores.slice(0, 6).sort((a, b) => a - b), 'top 6');
+assert.equal(ours.pinned?.name ?? null, pinned.show !== false && String(pinned.text ?? '').trim() ? String(pinned.name || '4lwayz').slice(0, 40) : null, 'pinned message shown or hidden');
 console.log(`OK: ${ours.leader} ${ours.score}% matches the site's rules`);

@@ -1,6 +1,6 @@
 name: Build TRMNL data
 
-# TRMNL polls data/trmnl.json (~1 KB) instead of the site's community.json and ~200 KB tracker.json.
+# TRMNL polls data/trmnl.json (~1 KB) instead of the site's community.json, pinned.json and ~200 KB tracker.json.
 # The site's Lab scoring run rewrites community.json about every 15 minutes; checking every 15 minutes keeps lag short even when GitHub skips some scheduled runs,
 # and a commit happens only when data/trmnl.json changed, i.e. at each site refresh (its `updated` time changes).
 on:

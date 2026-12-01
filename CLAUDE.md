@@ -1,6 +1,6 @@
 # trmnl-gtavi-portwatch
 
-A TRMNL plugin that shows the "Overall progress · Community-tested in PortWatch Lab" panel of [PortWatch VI](https://portwatch-vi.xyz). The repo holds no PortWatch code: a GitHub workflow downloads the site's public `data/community.json` (Lab scores) and `data/tracker.json` (its nuked-builds list), ranks the builds, and commits a small `data/trmnl.json` that TRMNL polls.
+A TRMNL plugin that shows the "Overall progress · Community-tested in PortWatch Lab" panel of [PortWatch VI](https://portwatch-vi.xyz). The repo holds no PortWatch code: a GitHub workflow downloads the site's public `data/community.json` (Lab scores) `data/tracker.json` (its nuked-builds list) and `data/pinned.json` (the owner's pinned message), ranks the builds, and commits a small `data/trmnl.json` that TRMNL polls.
 
 PortWatch VI belongs to someone else ([4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)). We only read its public data; we never send it anything and cannot change it.
 
@@ -9,7 +9,7 @@ The owner is a DevOps engineer, not a programmer. Documentation, comments and lo
 ## How it fits together
 
 ```text
-portwatch-vi.xyz/data/community.json (Lab scores, rewritten ~every 15 min) + data/tracker.json (~200 KB, nukedBuilds only)
+portwatch-vi.xyz/data/community.json (Lab scores, rewritten ~every 15 min) + data/tracker.json (~200 KB, nukedBuilds only) + data/pinned.json
   → .github/workflows/build-data.yml (every 15 minutes)
       → scripts/build-data.mjs   → data/trmnl.json (~2 KB), committed only when it changed (each Lab scoring run)
       → scripts/check-drift.mjs  → fails if our ranking rules no longer match the site's
@@ -55,7 +55,7 @@ Never commit a state where the documentation is known to be out of date.
 
 So whenever a field is added, renamed or removed in `build-data.mjs`, update every template that reads it, `check-drift.mjs` if it checks it, and the README table, in the same change.
 
-The four views do not share one layout: each is designed for its size (`half_vertical` and `quadrant` are too narrow for the six milestone labels and markers, so they show "Next: …" instead). A change to what the panel shows must still be carried to every view where it fits; when it does not fit a size, say so in that view's comment or the README.
+The four views do not share one layout: each is designed for its size (`half_vertical` and `quadrant` are too narrow for the six milestone labels and markers, so they show "Next: …" instead; the pinned message is on the TRMNL X only, in Full, Half horizontal and Half vertical; the OG and the Quadrant have no room for it). A change to what the panel shows must still be carried to every view where it fits; when it does not fit a size, say so in that view's comment or the README.
 
 ## Rule: our ranking must match the site's
 
