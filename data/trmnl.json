@@ -1,47 +1,41 @@
 {
- "updated": "2026-12-01T20:17:35.350Z",
- "score": 91.3,
- "leader": "Belobug",
+ "updated": "2026-12-01T19:16:32.463Z",
+ "score": 79,
+ "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 89.3,
- "booted": 21,
- "tracked": 45,
+ "top3": 72.2,
+ "testers": 1684,
+ "builds": 7,
  "milestones": [
   {
-   "label": "Groundwork",
-   "at": 0,
+   "label": "Exe runs",
+   "at": 6,
    "left": 0,
    "state": "reached"
   },
   {
-   "label": "Exe runs",
-   "at": 10,
-   "left": 3,
-   "state": "reached"
-  },
-  {
    "label": "First frame",
-   "at": 20,
-   "left": 13,
+   "at": 12,
+   "left": 5,
    "state": "reached"
   },
   {
    "label": "Main menu",
-   "at": 30,
-   "left": 23,
+   "at": 18,
+   "left": 11,
    "state": "reached"
   },
   {
    "label": "In the world",
-   "at": 40,
-   "left": 33,
+   "at": 24,
+   "left": 17,
    "state": "reached"
   },
   {
    "label": "Playable",
-   "at": 50,
-   "left": 43,
+   "at": 30,
+   "left": 23,
    "state": "reached"
   },
   {
@@ -53,58 +47,58 @@
  ],
  "markers": [
   {
-   "name": "AvatarManz",
-   "initials": "AV",
-   "score": 81.8,
-   "x": 81.8,
+   "name": "Whiplash-NVIDIA",
+   "initials": "WH",
+   "score": 59.3,
+   "x": 59.3,
    "leader": false,
-   "a": 60,
-   "left": 54
+   "a": 52,
+   "left": 46
   },
   {
-   "name": "Doomsday",
-   "initials": "DO",
-   "score": 82.1,
-   "x": 82.1,
+   "name": "foxhound",
+   "initials": "FO",
+   "score": 61,
+   "x": 61,
    "leader": false,
-   "a": 66,
-   "left": 60
+   "a": 58,
+   "left": 52
   },
   {
-   "name": "darkworldhm",
-   "initials": "DA",
-   "score": 84.8,
-   "x": 84.8,
+   "name": "Eikkapine's AMD Victory Build",
+   "initials": "EI",
+   "score": 65.3,
+   "x": 65.3,
    "leader": false,
-   "a": 72,
-   "left": 66
+   "a": 64,
+   "left": 58
   },
   {
-   "name": "NotNozy",
-   "initials": "NO",
-   "score": 87.1,
-   "x": 87.1,
+   "name": "mandy",
+   "initials": "MA",
+   "score": 66.6,
+   "x": 66.6,
    "leader": false,
-   "a": 78,
-   "left": 72
+   "a": 70,
+   "left": 64
   },
   {
-   "name": "CGBJ",
-   "initials": "CG",
-   "score": 89.6,
-   "x": 89.6,
+   "name": "ReVIctory",
+   "initials": "RE",
+   "score": 70.9,
+   "x": 70.9,
    "leader": false,
-   "a": 84,
-   "left": 78
+   "a": 76,
+   "left": 70
   },
   {
-   "name": "Belobug",
-   "initials": "BE",
-   "score": 91.3,
-   "x": 91.3,
+   "name": "VIctory-xmem",
+   "initials": "VI",
+   "score": 79,
+   "x": 79,
    "leader": true,
-   "a": 90,
-   "left": 84
+   "a": 82,
+   "left": 76
   }
  ]
 }

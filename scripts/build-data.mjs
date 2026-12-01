@@ -1,61 +1,56 @@
-// Builds data/trmnl.json from https://portwatch-vi.xyz/data/tracker.json (run by .github/workflows/build-data.yml).
-// TRMNL polls the small output instead of the ~200 KB tracker, which is over TRMNL's polling size limit.
+// Builds data/trmnl.json from PortWatch VI's public data (run by .github/workflows/build-data.yml):
+//   https://portwatch-vi.xyz/data/community.json  the PortWatch Lab's scores (what the site's headline shows)
+//   https://portwatch-vi.xyz/data/tracker.json    only its `nukedBuilds` list (builds taken off GitHub leave the bar at once)
+// TRMNL polls the small output instead of those files, which can go over TRMNL's polling size limit.
 import { writeFileSync } from 'node:fs';
 
-export function transform(input) {
-  if (!Array.isArray(input?.efforts)) throw new Error("tracker.json has no efforts[]: format changed?");
+// Ranks Lab builds the way the site's homepage does (renderOverall/labViews in assets/js/app.js, modeCounts in
+// assets/js/lab-engine.js). Scores are already computed in community.json (`lab.score`), so nothing is re-scored here:
+// only which builds and ray-tracing modes count. scripts/check-drift.mjs compares the result with the site's own code.
+const LADDER_SHARE = 30; // lab-engine.js: Playable sits at 30%
+const LAB_MIN_TESTERS = 25; // lab-engine.js: testers a mode needs before it counts
+// scoring.js MILESTONES without Groundwork (the Lab starts at "Exe runs"), at x LADDER_SHARE / 50 like the site's labAt.
+const MILESTONES = [
+  ['loads', 'Exe runs', 10], ['boots', 'First frame', 20], ['menu', 'Main menu', 30], ['world', 'In the world', 40],
+  ['playable', 'Playable', 50], ['complete', 'Complete', 100],
+].map(([key, label, at]) => ({ key, label, at: key === 'complete' ? 100 : Math.round((at * LADDER_SHARE) / 5) / 10 }));
 
-  // Copy of https://portwatch-vi.xyz/assets/js/scoring.js (MILESTONES, GROUNDWORK weights, STABILITY,
-  // scoreEffort, countsInHeadline, overall): keep in sync with it. scripts/check-drift.mjs fails when they disagree.
-  const MILESTONES = [
-    ['groundwork', 'Groundwork', 0], ['loads', 'Exe runs', 10], ['boots', 'First frame', 20],
-    ['menu', 'Main menu', 30], ['world', 'In the world', 40], ['playable', 'Playable', 50], ['complete', 'Complete', 100],
-  ].map(([key, label, at]) => ({ key, label, at }));
-  const TICK = Object.fromEntries(MILESTONES.map((m) => [m.key, m.at]));
-  const GW = { loader: 0.2, shaders: 0.28, graphics: 0.32, proven: 0.2 };
-  // Past Playable: four tracks (weights sum to 1) fill 50 to 100%.
-  const TRACKS = { story: 0.35, render: 0.25, perf: 0.2, stability: 0.2 };
-  const STAB = { often: 0.25, sometimes: 0.55, rarely: 0.8, stable: 1 }; // anything else (unknown, constant) = 0
-  const clamp01 = (v) => (Number.isFinite(+v) ? Math.min(1, Math.max(0, +v)) : 0);
-  const ladder = (v) => (v === true ? 1 : v === false || v == null ? 0 : clamp01(v));
-  const round1 = (v) => Math.round(v * 10) / 10;
-  function score(e) {
-    const gta = e.gta || {};
-    let s = TICK.loads * Object.keys(GW).reduce((a, k) => a + GW[k] * clamp01(e.groundwork?.[k]), 0);
-    let reached = 'groundwork';
-    let prev = s;
-    for (const key of ['loads', 'boots', 'menu', 'world', 'playable']) {
-      const v = ladder(gta[key]);
-      if (v >= 1) { s = prev = TICK[key]; reached = key; continue; }
-      if (v > 0) s = Math.max(s, prev + v * (TICK[key] - prev));
-      break;
-    }
-    if (reached === 'playable') {
-      const t = {
-        story: clamp01(gta.story), render: clamp01(gta.render), perf: clamp01((+gta.fps || 0) / 30),
-        stability: typeof gta.stability === 'number' ? clamp01(gta.stability) : STAB[gta.stability] || 0,
-      };
-      const quality = Object.keys(TRACKS).reduce((a, k) => a + TRACKS[k] * t[k], 0);
-      s = TICK.playable + quality * (TICK.complete - TICK.playable);
-      if (quality >= 1) reached = 'complete';
-    }
-    if (Number.isFinite(e.manualScore)) s = Math.min(100, Math.max(0, e.manualScore)); // owner's hand-set score
-    return { score: round1(s), reached };
-  }
-  const all = input.efforts;
-  const ranked = all.filter((e) => !e.nuked || e.nuked.keepScore === true) // site's countsInHeadline: nuked efforts stay if the owner kept their score
-    .map((e) => ({ e, ...score(e) }))
-    .sort((a, b) => b.score - a.score || (b.e.stats?.stars || 0) - (a.e.stats?.stars || 0));
+// One ray-tracing mode of a build, or null when it does not count: the site's modeView + modeCounts.
+function modeOf(b, mode) {
+  const m = b.modes?.[mode];
+  const main = b.rt === mode; // the main entry is the build's better-scoring mode
+  if (!main && !(m?.testers > 0)) return null;
+  const full = m?.lab ? m : main && b.lab ? b : null; // the mode in full; older runs only have score, fps and fidelity
+  const score = main ? b.lab?.score : m.lab ? m.lab.score : m.score;
+  if (!Number.isFinite(score)) return null;
+  const testers = (main ? m?.testers ?? b.testers : m.testers) || 0;
+  const playable = full ? full.lab.playable : m.score >= LADDER_SHARE;
+  const gta = full ? full.gta : { fps: m.fps, render: m.render };
+  const has = (v) => v != null && v !== '' && Number.isFinite(+v);
+  const parts = { perf: ['fps'], render: ['render'], memory: ['vramGb', 'ramGb'] }; // every part of a Playable score must be measured
+  const missing = playable && Object.keys(parts).some((k) => !(parts[k].some((f) => has(gta?.[f])) || full?.need?.[k] === 0));
+  if (testers < LAB_MIN_TESTERS || missing) return null;
+  return { name: b.name, score, testers, reached: (full ? full.lab.reached : playable ? 'playable' : null) || 'loads' };
+}
+
+export function transform(community, tracker) {
+  if (!community?.builds || !Array.isArray(tracker?.nukedBuilds)) throw new Error('community.json or tracker.json format changed?');
+  const nuked = new Set(tracker.nukedBuilds.map((n) => n.lab).filter(Boolean));
+  const ranked = Object.entries(community.builds)
+    .filter(([id, b]) => (b.status ?? 'testing') === 'testing' && !nuked.has(id))
+    .map(([, b]) => ['on', 'off'].map((m) => modeOf(b, m)).filter(Boolean).sort((a, c) => c.score - a.score || c.testers - a.testers)[0])
+    .filter(Boolean)
+    .sort((a, b) => b.score - a.score || b.testers - a.testers);
   const leader = ranked[0];
   const idx = (k) => MILESTONES.findIndex((m) => m.key === k);
   const furthest = ranked.reduce((b, r) => Math.max(b, idx(r.reached)), 0);
   const top3 = ranked.slice(0, 3);
-  const label = (k) => MILESTONES[idx(k)].label;
+  const round1 = (v) => Math.round(v * 10) / 10;
 
   // Top 6 on the bar. Like the site, spread the markers so they never overlap (min gap in % of bar width).
   const GAP = 6;
   const markers = ranked.slice(0, 6).map((r) => ({
-    name: r.e.name, initials: r.e.name.slice(0, 2).toUpperCase(), score: r.score, x: r.score, leader: r === leader,
+    name: r.name, initials: r.name.slice(0, 2).toUpperCase(), score: r.score, x: r.score, leader: r === leader,
   })).sort((a, b) => a.x - b.x);
   markers.forEach((m, i) => { m.a = i ? Math.max(m.x, markers[i - 1].a + GAP) : m.x; });
   const shift = markers.reduce((s, m) => s + (m.x - m.a), 0) / Math.max(1, markers.length);
@@ -65,23 +60,26 @@ export function transform(input) {
   markers.forEach((m) => { if (over > 0) m.a -= over; m.a = Math.round(m.a); m.left = m.a - 6; });
 
   return {
-    updated: input.updated, // when the site's scout last refreshed tracker.json (ISO, UTC)
+    updated: community.updated, // when the site's Lab scoring run last wrote community.json (ISO, UTC)
     score: leader ? leader.score : 0,
-    leader: leader ? leader.e.name : null,
-    leader_reached_label: leader ? label(leader.reached) : null,
+    leader: leader ? leader.name : null,
+    leader_reached_label: leader ? MILESTONES[idx(leader.reached)].label : null,
     furthest_label: MILESTONES[furthest].label,
     top3: top3.length ? round1(top3.reduce((a, r) => a + r.score, 0) / top3.length) : 0,
-    booted: all.filter((e) => ladder(e.gta?.boots) >= 1).length,
-    tracked: all.length,
+    testers: community.totals?.testers ?? 0,
+    builds: ranked.length,
     milestones: MILESTONES.map((m, i) => ({
-      label: m.label, at: m.at, left: Math.max(0, m.at - 7), // label box is 14% wide, centred on the tick
+      label: m.label, at: m.at, left: Math.max(0, Math.round(m.at - 7)), // label box is 14% wide, centred on the tick
       state: i <= furthest ? 'reached' : i === furthest + 1 ? 'next' : 'todo',
     })),
     markers,
   };
 }
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const res = await fetch('https://portwatch-vi.xyz/data/tracker.json');
-  if (!res.ok) throw new Error(`tracker.json: HTTP ${res.status}`);
-  writeFileSync(new URL('../data/trmnl.json', import.meta.url), JSON.stringify(transform(await res.json()), null, 1) + '\n');
+  const get = async (path) => {
+    const res = await fetch(`https://portwatch-vi.xyz/${path}`);
+    if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+    return res.json();
+  };
+  writeFileSync(new URL('../data/trmnl.json', import.meta.url), JSON.stringify(transform(await get('data/community.json'), await get('data/tracker.json')), null, 1) + '\n');
 }

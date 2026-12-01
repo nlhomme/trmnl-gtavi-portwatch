@@ -1,6 +1,5 @@
 {% comment %} Site's last data refresh, in the device owner's time zone. {% endcomment %}
 {% capture updated_line %}{% if updated %}Updated {{ updated | date: "%s" | plus: trmnl.user.utc_offset | date: "%-d %b, %H:%M" }}{% endif %}{% endcapture %}
-{% assign boot_ratio = booted | append: " / " | append: tracked %}
 
 {% template stat %}
 <div class="flex flex--col flex--left gap--xsmall p--2 outline">
@@ -13,7 +12,7 @@
   Positions use w--[Ncqw] spacers: the framework has no left--[x%], but .layout is a size container
   and the bar spans its full width, so N cqw == N% of the bar. One absolute layer per marker/label;
   a fixed-width box (left = centre - half width, computed by scripts/build-data.mjs) centres its content. &nbsp; stands in for a nowrap utility.
-  Milestone names: the ladder puts six milestones within the first 50% (10% apart, narrower than a name),
+  Milestone names: the Lab squeezes five milestones into the first 30% (6% apart, narrower than a name),
   so every other name drops one line (the blank line below) and neighbours never touch.
   Half horizontal is too short for two lines of names: it passes names: false and shows only the percentages.
 {% endcomment %}
@@ -41,7 +40,7 @@
 {% template bar %}
 <div class="relative w--full h--6 lg:h--10 rounded--full bg--gray-70">
   <div class="absolute top--0 left--0 h--full rounded--full bg--black w--[{{ score | round }}cqw]"></div>
-  {% for m in milestones %}{% unless forloop.first or forloop.last %}
+  {% for m in milestones %}{% unless forloop.last %}
   <div class="absolute top--0 left--0 w--full h--full flex flex--row flex--left gap--none">
     <div class="no-shrink w--[{{ m.at }}cqw]"></div>
     <div class="no-shrink w--[2px] h--full bg--white"></div>
@@ -53,11 +52,10 @@
 {% template milestone_labels %}
 <div class="relative w--full {% if names == false %}h--6 lg:h--10{% else %}h--16 lg:h--28 portrait:h--12 lg:portrait:h--20{% endif %} mt--2">
   {% for m in milestones %}
-  {% if forloop.first %}{% assign row = "flex--left" %}{% assign box = "flex--left" %}
-  {% elsif forloop.last %}{% assign row = "flex--right" %}{% assign box = "flex--right" %}
+  {% if forloop.last %}{% assign row = "flex--right" %}{% assign box = "flex--right" %}
   {% else %}{% assign row = "flex--left" %}{% assign box = "no-shrink w--[14cqw] flex--center-x" %}{% endif %}
   <div class="absolute top--0 left--0 w--full flex flex--row gap--none {{ row }}">
-    {% unless forloop.first or forloop.last %}<div class="no-shrink w--[{{ m.left }}cqw]"></div>{% endunless %}
+    {% unless forloop.last %}<div class="no-shrink w--[{{ m.left }}cqw]"></div>{% endunless %}
     <div class="flex flex--col {{ box }}">
       <span class="label label--small lg:label--base{% if m.state == 'todo' %} label--gray 1bit:text--black{% endif %}">{{ m.at }}%</span>
       {% unless names == false %}{% assign stagger = forloop.index | modulo: 2 %}{% if stagger == 0 and forloop.last == false %}<span class="label lg:label--large lg:portrait:label--base portrait:hidden lg:portrait:block">&nbsp;</span>{% endif %}
