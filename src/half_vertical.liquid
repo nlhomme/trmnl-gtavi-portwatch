@@ -10,6 +10,7 @@
     {% render "stat", value: testers, label: "Testers" %}
     {% render "stat", value: builds, label: "Builds ranked" %}
   </div>
+  {% render "pinned", pinned: pinned, lines: 3, og_lines: 2 %}
   <div class="flex flex--col flex--stretch-x gap--small w--full">
     {% render "bar", score: score, milestones: milestones %}
     <span class="label label--small lg:label--base">{{ next_line }}</span>
