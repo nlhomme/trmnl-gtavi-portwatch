@@ -1,6 +1,6 @@
 # trmnl-gtavi-portwatch
 
-A TRMNL plugin that shows the "Overall progress · Closest effort to playable" panel of [PortWatch VI](https://portwatch-vi.xyz). The repo holds no PortWatch code: a GitHub workflow downloads the site's public `data/tracker.json`, scores it, and commits a small `data/trmnl.json` that TRMNL polls.
+A TRMNL plugin that shows the "Overall progress · Community-tested in PortWatch Lab" panel of [PortWatch VI](https://portwatch-vi.xyz). The repo holds no PortWatch code: a GitHub workflow downloads the site's public `data/community.json` (Lab scores) and `data/tracker.json` (its nuked-builds list), ranks the builds, and commits a small `data/trmnl.json` that TRMNL polls.
 
 PortWatch VI belongs to someone else ([4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)). We only read its public data; we never send it anything and cannot change it.
 
@@ -9,15 +9,15 @@ The owner is a DevOps engineer, not a programmer. Documentation, comments and lo
 ## How it fits together
 
 ```text
-portwatch-vi.xyz/data/tracker.json (~200 KB, updated every 3 h by the site's scout)
+portwatch-vi.xyz/data/community.json (Lab scores, rewritten ~every 15 min) + data/tracker.json (~200 KB, nukedBuilds only)
   → .github/workflows/build-data.yml (every 15 minutes)
-      → scripts/build-data.mjs   → data/trmnl.json (~2 KB), committed only when it changed (each site refresh, ~8 a day)
-      → scripts/check-drift.mjs  → fails if our scoring no longer matches the site's
+      → scripts/build-data.mjs   → data/trmnl.json (~2 KB), committed only when it changed (each Lab scoring run)
+      → scripts/check-drift.mjs  → fails if our ranking rules no longer match the site's
 TRMNL polls raw.githubusercontent.com/nlhomme/trmnl-gtavi-portwatch/main/data/trmnl.json
   → renders src/*.liquid
 ```
 
-Why not poll `tracker.json` directly: TRMNL degrades private plugins whose polled response is over ~100 KB.
+Why not poll the site's files directly: TRMNL degrades private plugins whose polled response is over ~100 KB.
 
 ## Rule: the documentation must ALWAYS be up to date
 
@@ -55,14 +55,14 @@ Never commit a state where the documentation is known to be out of date.
 
 So whenever a field is added, renamed or removed in `build-data.mjs`, update every template that reads it, `check-drift.mjs` if it checks it, and the README table, in the same change.
 
-The four views do not share one layout: each is designed for its size (`half_vertical` and `quadrant` are too narrow for the seven milestone labels and markers, so they show "Next: …" instead). A change to what the panel shows must still be carried to every view where it fits; when it does not fit a size, say so in that view's comment or the README.
+The four views do not share one layout: each is designed for its size (`half_vertical` and `quadrant` are too narrow for the six milestone labels and markers, so they show "Next: …" instead). A change to what the panel shows must still be carried to every view where it fits; when it does not fit a size, say so in that view's comment or the README.
 
-## Rule: our scoring must match the site's
+## Rule: our ranking must match the site's
 
-`build-data.mjs` holds a copy of the site's `assets/js/scoring.js` (milestones, groundwork weights, stability values, top-3 and "furthest" rules). The copy must give the same numbers as the original.
+`build-data.mjs` holds a copy of the rules the site's homepage uses to rank PortWatch Lab builds (`labViews`/`renderOverall` in `assets/js/app.js`; `modeCounts` and `LADDER_SHARE` in `assets/js/lab-engine.js`; milestones in `assets/js/scoring.js`). It does not re-score: Lab scores are read from `community.json`. The copy must pick the same builds and give the same numbers as the original.
 
-- When the site's `scoring.js` changes, port the change to `build-data.mjs` and keep the `MILESTONES` comment pointing at the original.
-- `check-drift.mjs` runs the site's live `scoring.js` and compares: never weaken or skip it to make the workflow green. A red run means the copy is out of date.
+- When those site files change, port the change to `build-data.mjs` and keep its comments pointing at the originals.
+- `check-drift.mjs` imports the site's live `lab-engine.js` and `scoring.js` and compares: never weaken or skip it to make the workflow green. A red run means the copy is out of date.
 - `check-drift.mjs` runs code downloaded from the site. In the workflow it must keep running with **no push access**: keep `persist-credentials: false` on the checkout, and give `GITHUB_TOKEN` only to the commit step.
 
 ## Rule: a workflow-failure issue is fixed only when the workflow succeeds

@@ -1,7 +1,7 @@
 name: Build TRMNL data
 
-# TRMNL polls data/trmnl.json (~1 KB) instead of the site's ~200 KB tracker.json.
-# The site's scout updates the tracker every 3 hours; checking every 15 minutes keeps lag short even when GitHub skips some scheduled runs,
+# TRMNL polls data/trmnl.json (~1 KB) instead of the site's community.json and ~200 KB tracker.json.
+# The site's Lab scoring run rewrites community.json about every 15 minutes; checking every 15 minutes keeps lag short even when GitHub skips some scheduled runs,
 # and a commit happens only when data/trmnl.json changed, i.e. at each site refresh (its `updated` time changes).
 on:
   schedule:
@@ -29,8 +29,8 @@ jobs:
       - name: Build data/trmnl.json
         run: node scripts/build-data.mjs
 
-      # Fails (leaving the last good trmnl.json published) if the site changed its scoring.
-      - name: Check against the site's scoring.js
+      # Fails (leaving the last good trmnl.json published) if the site changed which builds count or its milestones.
+      - name: Check against the site's lab-engine.js and scoring.js
         run: node scripts/check-drift.mjs
 
       - name: Commit if changed
@@ -65,7 +65,7 @@ jobs:
               gh issue comment "$N" --body "Still failing at $NOW: $RUN_URL"
             else
               gh issue create --label workflow-failure --title "Build TRMNL data is failing" \
-                --body "The workflow failed at $NOW: $RUN_URL. The display keeps showing the last good data. If the failing step is the drift check, the site changed its scoring and scripts/build-data.mjs must be updated. This issue closes itself when a run succeeds."
+                --body "The workflow failed at $NOW: $RUN_URL. The display keeps showing the last good data. If the failing step is the drift check, the site changed its ranking rules and scripts/build-data.mjs must be updated. This issue closes itself when a run succeeds."
             fi
           elif [ -n "$N" ]; then
             gh issue close "$N" --comment "Fixed by $RUN_URL ($NOW)."
