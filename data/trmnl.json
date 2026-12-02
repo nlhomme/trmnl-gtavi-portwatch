@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T07:47:34.819Z",
- "score": 79.2,
+ "updated": "2026-12-02T10:15:10.288Z",
+ "score": 79.1,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 73.5,
- "testers": 1899,
- "builds": 9,
+ "top3": 73.7,
+ "testers": 1926,
+ "builds": 10,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "foxhound",
-   "initials": "FO",
-   "score": 61.2,
-   "x": 61.2,
+   "name": "MiniVI",
+   "initials": "MI",
+   "score": 62.1,
+   "x": 62.1,
    "leader": false,
    "a": 54,
    "left": 48
@@ -58,8 +58,8 @@
   {
    "name": "Eikkapine's AMD Victory Build",
    "initials": "EI",
-   "score": 66.1,
-   "x": 66.1,
+   "score": 66.3,
+   "x": 66.3,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,15 +67,15 @@
   {
    "name": "Leila",
    "initials": "LE",
-   "score": 67.3,
-   "x": 67.3,
+   "score": 66.8,
+   "x": 66.8,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "ReVIctory",
-   "initials": "RE",
+   "name": "mandy",
+   "initials": "MA",
    "score": 70.4,
    "x": 70.4,
    "leader": false,
@@ -83,10 +83,10 @@
    "left": 66
   },
   {
-   "name": "mandy",
-   "initials": "MA",
-   "score": 70.9,
-   "x": 70.9,
+   "name": "ReVIctory",
+   "initials": "RE",
+   "score": 71.6,
+   "x": 71.6,
    "leader": false,
    "a": 78,
    "left": 72
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 79.2,
-   "x": 79.2,
+   "score": 79.1,
+   "x": 79.1,
    "leader": true,
    "a": 84,
    "left": 78
