@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T23:38:18.874Z",
- "score": 78.4,
+ "updated": "2026-12-02T00:45:57.642Z",
+ "score": 78.5,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 72.8,
- "testers": 1792,
+ "top3": 72.9,
+ "testers": 1812,
  "builds": 9,
  "milestones": [
   {
@@ -67,8 +67,8 @@
   {
    "name": "Leila",
    "initials": "LE",
-   "score": 68.6,
-   "x": 68.6,
+   "score": 68.8,
+   "x": 68.8,
    "leader": false,
    "a": 66,
    "left": 60
@@ -76,8 +76,8 @@
   {
    "name": "mandy",
    "initials": "MA",
-   "score": 69.1,
-   "x": 69.1,
+   "score": 69.5,
+   "x": 69.5,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 71,
-   "x": 71,
+   "score": 70.8,
+   "x": 70.8,
    "leader": false,
    "a": 78,
    "left": 72
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 78.4,
-   "x": 78.4,
+   "score": 78.5,
+   "x": 78.5,
    "leader": true,
    "a": 84,
    "left": 78
