@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T21:08:11.095Z",
- "score": 77,
+ "updated": "2026-12-02T23:10:36.919Z",
+ "score": 77.6,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 72.2,
- "testers": 2072,
- "builds": 14,
+ "top3": 72.4,
+ "testers": 2101,
+ "builds": 15,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,8 +47,8 @@
  ],
  "markers": [
   {
-   "name": "foxhound",
-   "initials": "FO",
+   "name": "Leila",
+   "initials": "LE",
    "score": 65,
    "x": 65,
    "leader": false,
@@ -56,10 +56,10 @@
    "left": 48
   },
   {
-   "name": "Leila",
-   "initials": "LE",
-   "score": 65.6,
-   "x": 65.6,
+   "name": "foxhound",
+   "initials": "FO",
+   "score": 65.1,
+   "x": 65.1,
    "leader": false,
    "a": 60,
    "left": 54
@@ -76,8 +76,8 @@
   {
    "name": "mandy",
    "initials": "MA",
-   "score": 69.3,
-   "x": 69.3,
+   "score": 69.6,
+   "x": 69.6,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 70.3,
-   "x": 70.3,
+   "score": 70.1,
+   "x": 70.1,
    "leader": false,
    "a": 78,
    "left": 72
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 77,
-   "x": 77,
+   "score": 77.6,
+   "x": 77.6,
    "leader": true,
    "a": 84,
    "left": 78
