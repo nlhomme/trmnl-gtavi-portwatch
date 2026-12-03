@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T11:45:16.380Z",
- "score": 77.3,
+ "updated": "2026-12-03T13:43:58.358Z",
+ "score": 77,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 74.6,
- "testers": 2255,
+ "top3": 74.5,
+ "testers": 2280,
  "builds": 16,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Eikkapine's AMD Victory Build",
    "initials": "EI",
-   "score": 66.2,
-   "x": 66.2,
+   "score": 66.4,
+   "x": 66.4,
    "leader": false,
    "a": 56,
    "left": 50
@@ -65,19 +65,19 @@
    "left": 56
   },
   {
-   "name": "mandy",
-   "initials": "MA",
-   "score": 69.9,
-   "x": 69.9,
+   "name": "ReVIctory",
+   "initials": "RE",
+   "score": 69.8,
+   "x": 69.8,
    "leader": false,
    "a": 68,
    "left": 62
   },
   {
-   "name": "ReVIctory",
-   "initials": "RE",
-   "score": 70.3,
-   "x": 70.3,
+   "name": "mandy",
+   "initials": "MA",
+   "score": 69.9,
+   "x": 69.9,
    "leader": false,
    "a": 74,
    "left": 68
@@ -85,8 +85,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 76.1,
-   "x": 76.1,
+   "score": 76.5,
+   "x": 76.5,
    "leader": false,
    "a": 80,
    "left": 74
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 77.3,
-   "x": 77.3,
+   "score": 77,
+   "x": 77,
    "leader": true,
    "a": 86,
    "left": 80
