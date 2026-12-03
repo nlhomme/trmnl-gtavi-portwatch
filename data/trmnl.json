@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T13:43:58.358Z",
+ "updated": "2026-12-03T14:49:41.568Z",
  "score": 77,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 74.5,
- "testers": 2280,
+ "testers": 2288,
  "builds": 16,
  "milestones": [
   {
@@ -58,11 +58,20 @@
   {
    "name": "sixmoon",
    "initials": "SI",
-   "score": 67,
-   "x": 67,
+   "score": 67.3,
+   "x": 67.3,
    "leader": false,
    "a": 62,
    "left": 56
+  },
+  {
+   "name": "mandy",
+   "initials": "MA",
+   "score": 69.7,
+   "x": 69.7,
+   "leader": false,
+   "a": 68,
+   "left": 62
   },
   {
    "name": "ReVIctory",
@@ -70,23 +79,14 @@
    "score": 69.8,
    "x": 69.8,
    "leader": false,
-   "a": 68,
-   "left": 62
-  },
-  {
-   "name": "mandy",
-   "initials": "MA",
-   "score": 69.9,
-   "x": 69.9,
-   "leader": false,
    "a": 74,
    "left": 68
   },
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 76.5,
-   "x": 76.5,
+   "score": 76.6,
+   "x": 76.6,
    "leader": false,
    "a": 80,
    "left": 74
