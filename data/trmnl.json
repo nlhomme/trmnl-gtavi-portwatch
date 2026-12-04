@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T16:25:22.633Z",
- "score": 78,
+ "updated": "2026-12-04T17:32:08.718Z",
+ "score": 78.1,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 75.3,
- "testers": 2625,
+ "testers": 2648,
  "builds": 18,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "longroad",
    "initials": "LO",
-   "score": 68.2,
-   "x": 68.2,
+   "score": 68.4,
+   "x": 68.4,
    "leader": false,
    "a": 57,
    "left": 51
@@ -76,8 +76,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 72,
-   "x": 72,
+   "score": 72.2,
+   "x": 72.2,
    "leader": false,
    "a": 75,
    "left": 69
@@ -85,8 +85,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.8,
-   "x": 75.8,
+   "score": 75.7,
+   "x": 75.7,
    "leader": false,
    "a": 81,
    "left": 75
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 78,
-   "x": 78,
+   "score": 78.1,
+   "x": 78.1,
    "leader": true,
    "a": 87,
    "left": 81
