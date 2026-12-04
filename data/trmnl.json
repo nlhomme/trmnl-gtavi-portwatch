@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T05:15:48.608Z",
+ "updated": "2026-12-04T06:23:59.079Z",
  "score": 77.7,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 74.7,
- "testers": 2505,
+ "top3": 74.6,
+ "testers": 2515,
  "builds": 18,
  "milestones": [
   {
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "sixmoon",
-   "initials": "SI",
-   "score": 66.6,
-   "x": 66.6,
+   "name": "longroad",
+   "initials": "LO",
+   "score": 67.6,
+   "x": 67.6,
    "leader": false,
    "a": 57,
    "left": 51
@@ -85,8 +85,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.2,
-   "x": 75.2,
+   "score": 75,
+   "x": 75,
    "leader": false,
    "a": 81,
    "left": 75
