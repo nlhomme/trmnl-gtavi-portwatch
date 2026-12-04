@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T18:31:08.531Z",
- "score": 78,
+ "updated": "2026-12-04T19:44:14.641Z",
+ "score": 78.3,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 75.4,
- "testers": 2663,
- "builds": 18,
+ "top3": 75.3,
+ "testers": 2681,
+ "builds": 19,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "longroad",
-   "initials": "LO",
-   "score": 68.4,
-   "x": 68.4,
+   "name": "victory-bogdy",
+   "initials": "VI",
+   "score": 68.1,
+   "x": 68.1,
    "leader": false,
    "a": 57,
    "left": 51
@@ -67,8 +67,8 @@
   {
    "name": "mandy",
    "initials": "MA",
-   "score": 70.4,
-   "x": 70.4,
+   "score": 70.6,
+   "x": 70.6,
    "leader": false,
    "a": 69,
    "left": 63
@@ -76,8 +76,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 72.2,
-   "x": 72.2,
+   "score": 72.4,
+   "x": 72.4,
    "leader": false,
    "a": 75,
    "left": 69
@@ -85,8 +85,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.9,
-   "x": 75.9,
+   "score": 75.2,
+   "x": 75.2,
    "leader": false,
    "a": 81,
    "left": 75
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 78,
-   "x": 78,
+   "score": 78.3,
+   "x": 78.3,
    "leader": true,
    "a": 87,
    "left": 81
