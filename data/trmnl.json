@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T17:32:08.718Z",
- "score": 78.1,
+ "updated": "2026-12-04T18:31:08.531Z",
+ "score": 78,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 75.3,
- "testers": 2648,
+ "top3": 75.4,
+ "testers": 2663,
  "builds": 18,
  "milestones": [
   {
@@ -85,8 +85,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.7,
-   "x": 75.7,
+   "score": 75.9,
+   "x": 75.9,
    "leader": false,
    "a": 81,
    "left": 75
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 78.1,
-   "x": 78.1,
+   "score": 78,
+   "x": 78,
    "leader": true,
    "a": 87,
    "left": 81
