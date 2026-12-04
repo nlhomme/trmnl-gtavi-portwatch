@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T11:34:35.799Z",
- "score": 78.1,
+ "updated": "2026-12-04T12:44:44.717Z",
+ "score": 78.2,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 75,
- "testers": 2564,
+ "top3": 75.2,
+ "testers": 2575,
  "builds": 18,
  "milestones": [
   {
@@ -76,8 +76,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 71.2,
-   "x": 71.2,
+   "score": 71.6,
+   "x": 71.6,
    "leader": false,
    "a": 75,
    "left": 69
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 78.1,
-   "x": 78.1,
+   "score": 78.2,
+   "x": 78.2,
    "leader": true,
    "a": 87,
    "left": 81
