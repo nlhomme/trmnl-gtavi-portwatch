@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T18:21:19.304Z",
- "score": 85.1,
+ "updated": "2026-12-05T19:33:32.601Z",
+ "score": 87.1,
  "leader": "CNF",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 80.9,
- "testers": 2930,
+ "top3": 81,
+ "testers": 2943,
  "builds": 23,
  "milestones": [
   {
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "VIctory-Hydra",
-   "initials": "VI",
-   "score": 72.3,
-   "x": 72.3,
+   "name": "Arbor-mix",
+   "initials": "AR",
+   "score": 72.1,
+   "x": 72.1,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,8 +58,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 75.3,
-   "x": 75.3,
+   "score": 75.5,
+   "x": 75.5,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,26 +67,26 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.4,
-   "x": 75.4,
+   "score": 75.6,
+   "x": 75.6,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "VIctory-xmem",
-   "initials": "VI",
-   "score": 78.4,
-   "x": 78.4,
+   "name": "ReVictory-RDNA3",
+   "initials": "RE",
+   "score": 77.7,
+   "x": 77.7,
    "leader": false,
    "a": 78,
    "left": 72
   },
   {
-   "name": "ReVictory-RDNA3",
-   "initials": "RE",
-   "score": 79.2,
-   "x": 79.2,
+   "name": "VIctory-xmem",
+   "initials": "VI",
+   "score": 78.1,
+   "x": 78.1,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 85.1,
-   "x": 85.1,
+   "score": 87.1,
+   "x": 87.1,
    "leader": true,
    "a": 90,
    "left": 84
