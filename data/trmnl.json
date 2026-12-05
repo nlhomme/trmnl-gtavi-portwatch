@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T15:49:59.231Z",
- "score": 80.1,
+ "updated": "2026-12-05T16:35:19.487Z",
+ "score": 79.2,
  "leader": "ReVictory-RDNA3",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 77.9,
- "testers": 2887,
+ "top3": 77.6,
+ "testers": 2901,
  "builds": 21,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "Arbor-mix",
    "initials": "AR",
-   "score": 72.3,
-   "x": 72.3,
+   "score": 72.5,
+   "x": 72.5,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 74.7,
-   "x": 74.7,
+   "score": 74.9,
+   "x": 74.9,
    "leader": false,
    "a": 72,
    "left": 66
@@ -94,8 +94,8 @@
   {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
-   "score": 80.1,
-   "x": 80.1,
+   "score": 79.2,
+   "x": 79.2,
    "leader": true,
    "a": 90,
    "left": 84
@@ -103,7 +103,7 @@
  ],
  "pinned": {
   "name": "4lwayz",
-  "text": "ReVIctory and Mandy are projects that seem to have promising results so far but need more testing to confirm.",
-  "updated": "2026-12-01T15:00:45Z"
+  "text": "CNF is the best looking build I've seen so far and it runs smoothly at around 20FPS, we're getting closer!",
+  "updated": "2026-12-05T16:52:20Z"
  }
 }
