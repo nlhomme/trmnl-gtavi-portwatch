@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T08:41:47.316Z",
- "score": 81.5,
+ "updated": "2026-12-05T09:40:31.502Z",
+ "score": 81.6,
  "leader": "ReVictory-RDNA3",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 78.4,
- "testers": 2804,
+ "top3": 78.5,
+ "testers": 2811,
  "builds": 21,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "mandy",
    "initials": "MA",
-   "score": 70.3,
-   "x": 70.3,
+   "score": 70.1,
+   "x": 70.1,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 74.7,
-   "x": 74.7,
+   "score": 74.5,
+   "x": 74.5,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.4,
-   "x": 75.4,
+   "score": 75.5,
+   "x": 75.5,
    "leader": false,
    "a": 78,
    "left": 72
@@ -94,8 +94,8 @@
   {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
-   "score": 81.5,
-   "x": 81.5,
+   "score": 81.6,
+   "x": 81.6,
    "leader": true,
    "a": 90,
    "left": 84
