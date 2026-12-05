@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T17:27:42.411Z",
- "score": 84.3,
+ "updated": "2026-12-05T18:21:19.304Z",
+ "score": 85.1,
  "leader": "CNF",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 80.6,
- "testers": 2917,
+ "top3": 80.9,
+ "testers": 2930,
  "builds": 23,
  "milestones": [
   {
@@ -47,8 +47,8 @@
  ],
  "markers": [
   {
-   "name": "Arbor-mix",
-   "initials": "AR",
+   "name": "VIctory-Hydra",
+   "initials": "VI",
    "score": 72.3,
    "x": 72.3,
    "leader": false,
@@ -94,8 +94,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 84.3,
-   "x": 84.3,
+   "score": 85.1,
+   "x": 85.1,
    "leader": true,
    "a": 90,
    "left": 84
