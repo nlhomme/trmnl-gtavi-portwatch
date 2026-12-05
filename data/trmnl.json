@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T20:25:25.080Z",
- "score": 87.4,
+ "updated": "2026-12-05T21:24:09.921Z",
+ "score": 88.8,
  "leader": "CNF",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 81.3,
- "testers": 2967,
+ "top3": 81.8,
+ "testers": 2996,
  "builds": 23,
  "milestones": [
   {
@@ -49,26 +49,26 @@
   {
    "name": "Arbor-mix",
    "initials": "AR",
-   "score": 71.9,
-   "x": 71.9,
+   "score": 72.1,
+   "x": 72.1,
    "leader": false,
    "a": 60,
    "left": 54
+  },
+  {
+   "name": "ReVIctory",
+   "initials": "RE",
+   "score": 75.2,
+   "x": 75.2,
+   "leader": false,
+   "a": 66,
+   "left": 60
   },
   {
    "name": "Darner",
    "initials": "DA",
    "score": 75.3,
    "x": 75.3,
-   "leader": false,
-   "a": 66,
-   "left": 60
-  },
-  {
-   "name": "ReVIctory",
-   "initials": "RE",
-   "score": 75.5,
-   "x": 75.5,
    "leader": false,
    "a": 72,
    "left": 66
@@ -94,8 +94,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 87.4,
-   "x": 87.4,
+   "score": 88.8,
+   "x": 88.8,
    "leader": true,
    "a": 90,
    "left": 84
