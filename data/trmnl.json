@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T14:52:38.405Z",
- "score": 80.4,
+ "updated": "2026-12-05T15:49:59.231Z",
+ "score": 80.1,
  "leader": "ReVictory-RDNA3",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 78,
- "testers": 2866,
+ "top3": 77.9,
+ "testers": 2887,
  "builds": 21,
  "milestones": [
   {
@@ -94,8 +94,8 @@
   {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
-   "score": 80.4,
-   "x": 80.4,
+   "score": 80.1,
+   "x": 80.1,
    "leader": true,
    "a": 90,
    "left": 84
