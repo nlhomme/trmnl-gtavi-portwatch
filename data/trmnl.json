@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T04:09:29.257Z",
- "score": 78.3,
+ "updated": "2026-12-05T05:25:55.899Z",
+ "score": 78.4,
  "leader": "VIctory-xmem",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 76.3,
- "testers": 2776,
+ "testers": 2784,
  "builds": 20,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 69.5,
-   "x": 69.5,
+   "score": 69.7,
+   "x": 69.7,
    "leader": false,
    "a": 58,
    "left": 52
@@ -67,8 +67,8 @@
   {
    "name": "Arbor-mix",
    "initials": "AR",
-   "score": 72.4,
-   "x": 72.4,
+   "score": 72.3,
+   "x": 72.3,
    "leader": false,
    "a": 70,
    "left": 64
@@ -76,8 +76,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 75,
-   "x": 75,
+   "score": 74.9,
+   "x": 74.9,
    "leader": false,
    "a": 76,
    "left": 70
@@ -94,8 +94,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 78.3,
-   "x": 78.3,
+   "score": 78.4,
+   "x": 78.4,
    "leader": true,
    "a": 88,
    "left": 82
