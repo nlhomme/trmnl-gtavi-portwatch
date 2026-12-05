@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T10:42:06.944Z",
+ "updated": "2026-12-05T11:40:28.203Z",
  "score": 81.7,
  "leader": "ReVictory-RDNA3",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 78.5,
- "testers": 2819,
+ "top3": 78.6,
+ "testers": 2827,
  "builds": 21,
  "milestones": [
   {
@@ -76,8 +76,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.5,
-   "x": 75.5,
+   "score": 75.7,
+   "x": 75.7,
    "leader": false,
    "a": 78,
    "left": 72
