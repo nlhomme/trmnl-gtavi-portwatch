@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T13:52:05.161Z",
- "score": 89.7,
+ "updated": "2026-12-06T14:38:03.430Z",
+ "score": 89.5,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 85.1,
- "testers": 3329,
+ "top3": 85.4,
+ "testers": 3346,
  "builds": 24,
  "milestones": [
   {
@@ -47,19 +47,19 @@
  ],
  "markers": [
   {
-   "name": "ReVIctory",
-   "initials": "RE",
-   "score": 75.6,
-   "x": 75.6,
+   "name": "Darner",
+   "initials": "DA",
+   "score": 75.5,
+   "x": 75.5,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "Darner",
-   "initials": "DA",
-   "score": 75.7,
-   "x": 75.7,
+   "name": "ReVIctory",
+   "initials": "RE",
+   "score": 75.6,
+   "x": 75.6,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 78.4,
-   "x": 78.4,
+   "score": 78.3,
+   "x": 78.3,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 86.4,
-   "x": 86.4,
+   "score": 87.7,
+   "x": 87.7,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 89.7,
-   "x": 89.7,
+   "score": 89.5,
+   "x": 89.5,
    "leader": true,
    "a": 90,
    "left": 84
