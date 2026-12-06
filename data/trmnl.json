@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T19:24:06.064Z",
- "score": 88.4,
+ "updated": "2026-12-06T20:26:16.632Z",
+ "score": 89.3,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 85.3,
- "testers": 3458,
+ "top3": 85.6,
+ "testers": 3480,
  "builds": 23,
  "milestones": [
   {
@@ -47,19 +47,19 @@
  ],
  "markers": [
   {
-   "name": "ReVIctory",
-   "initials": "RE",
-   "score": 75.8,
-   "x": 75.8,
+   "name": "Darner",
+   "initials": "DA",
+   "score": 75.9,
+   "x": 75.9,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "Darner",
-   "initials": "DA",
-   "score": 75.9,
-   "x": 75.9,
+   "name": "ReVIctory",
+   "initials": "RE",
+   "score": 76,
+   "x": 76,
    "leader": false,
    "a": 66,
    "left": 60
@@ -94,8 +94,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.4,
-   "x": 88.4,
+   "score": 89.3,
+   "x": 89.3,
    "leader": true,
    "a": 90,
    "left": 84
@@ -103,7 +103,7 @@
  ],
  "pinned": {
   "name": "4lwayz",
-  "text": "CNF is the best looking build I've seen so far and it runs smoothly at around 20FPS, we're getting closer!",
-  "updated": "2026-12-05T16:52:20Z"
+  "text": "Working on some big changes and new features to the site, stay tuned! You're gonna love this one",
+  "updated": "2026-12-06T20:38:57Z"
  }
 }
