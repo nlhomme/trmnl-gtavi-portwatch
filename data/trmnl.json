@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T08:54:44.310Z",
- "score": 88.4,
- "leader": "CNF",
+ "updated": "2026-12-06T09:55:53.566Z",
+ "score": 94.1,
+ "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 81.9,
- "testers": 3244,
- "builds": 23,
+ "top3": 87.2,
+ "testers": 3258,
+ "builds": 24,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,31 +47,22 @@
  ],
  "markers": [
   {
-   "name": "longroad",
-   "initials": "LO",
-   "score": 71.9,
-   "x": 71.9,
-   "leader": false,
-   "a": 60,
-   "left": 54
-  },
-  {
    "name": "ReVIctory",
    "initials": "RE",
    "score": 75.3,
    "x": 75.3,
    "leader": false,
-   "a": 66,
-   "left": 60
+   "a": 60,
+   "left": 54
   },
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.4,
-   "x": 75.4,
+   "score": 75.5,
+   "x": 75.5,
    "leader": false,
-   "a": 72,
-   "left": 66
+   "a": 66,
+   "left": 60
   },
   {
    "name": "VIctory-xmem",
@@ -79,23 +70,32 @@
    "score": 78.4,
    "x": 78.4,
    "leader": false,
-   "a": 78,
-   "left": 72
+   "a": 72,
+   "left": 66
   },
   {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
-   "score": 78.9,
-   "x": 78.9,
+   "score": 79,
+   "x": 79,
    "leader": false,
-   "a": 84,
-   "left": 78
+   "a": 78,
+   "left": 72
   },
   {
    "name": "CNF",
    "initials": "CN",
    "score": 88.4,
    "x": 88.4,
+   "leader": false,
+   "a": 84,
+   "left": 78
+  },
+  {
+   "name": "larp-amd",
+   "initials": "LA",
+   "score": 94.1,
+   "x": 94.1,
    "leader": true,
    "a": 90,
    "left": 84
