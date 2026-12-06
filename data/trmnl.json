@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T01:11:44.625Z",
- "score": 87.9,
+ "updated": "2026-12-06T02:26:18.105Z",
+ "score": 88,
  "leader": "CNF",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 81.7,
- "testers": 3099,
+ "top3": 81.8,
+ "testers": 3132,
  "builds": 23,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "longroad",
    "initials": "LO",
-   "score": 72.1,
-   "x": 72.1,
+   "score": 72.3,
+   "x": 72.3,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "ReVIctory",
    "initials": "RE",
-   "score": 75.5,
-   "x": 75.5,
+   "score": 75.7,
+   "x": 75.7,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
-   "score": 78.7,
-   "x": 78.7,
+   "score": 79,
+   "x": 79,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 87.9,
-   "x": 87.9,
+   "score": 88,
+   "x": 88,
    "leader": true,
    "a": 90,
    "left": 84
