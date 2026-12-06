@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T03:32:10.841Z",
- "score": 88.1,
+ "updated": "2026-12-06T04:39:56.949Z",
+ "score": 87.7,
  "leader": "CNF",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 81.9,
- "testers": 3167,
+ "top3": 81.7,
+ "testers": 3182,
  "builds": 23,
  "milestones": [
   {
@@ -76,8 +76,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 78.4,
-   "x": 78.4,
+   "score": 78.3,
+   "x": 78.3,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
-   "score": 79.1,
-   "x": 79.1,
+   "score": 79,
+   "x": 79,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 88.1,
-   "x": 88.1,
+   "score": 87.7,
+   "x": 87.7,
    "leader": true,
    "a": 90,
    "left": 84
