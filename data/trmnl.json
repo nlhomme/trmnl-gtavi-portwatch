@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T18:20:30.276Z",
- "score": 88.6,
+ "updated": "2026-12-06T19:24:06.064Z",
+ "score": 88.4,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 85.4,
- "testers": 3433,
- "builds": 24,
+ "top3": 85.3,
+ "testers": 3458,
+ "builds": 23,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,19 +47,19 @@
  ],
  "markers": [
   {
-   "name": "Darner",
-   "initials": "DA",
-   "score": 75.9,
-   "x": 75.9,
+   "name": "ReVIctory",
+   "initials": "RE",
+   "score": 75.8,
+   "x": 75.8,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "ReVIctory",
-   "initials": "RE",
-   "score": 76,
-   "x": 76,
+   "name": "Darner",
+   "initials": "DA",
+   "score": 75.9,
+   "x": 75.9,
    "leader": false,
    "a": 66,
    "left": 60
@@ -76,8 +76,8 @@
   {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
-   "score": 79.2,
-   "x": 79.2,
+   "score": 79.3,
+   "x": 79.3,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 88.3,
-   "x": 88.3,
+   "score": 88.2,
+   "x": 88.2,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.6,
-   "x": 88.6,
+   "score": 88.4,
+   "x": 88.4,
    "leader": true,
    "a": 90,
    "left": 84
