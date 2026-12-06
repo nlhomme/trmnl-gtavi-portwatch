@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T05:43:45.270Z",
- "score": 88.4,
+ "updated": "2026-12-06T06:45:42.033Z",
+ "score": 88,
  "leader": "CNF",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 81.9,
- "testers": 3203,
+ "top3": 81.8,
+ "testers": 3218,
  "builds": 23,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.3,
-   "x": 75.3,
+   "score": 75.1,
+   "x": 75.1,
    "leader": false,
    "a": 66,
    "left": 60
@@ -94,8 +94,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 88.4,
-   "x": 88.4,
+   "score": 88,
+   "x": 88,
    "leader": true,
    "a": 90,
    "left": 84
