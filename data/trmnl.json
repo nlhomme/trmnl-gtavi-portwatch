@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T03:50:33.865Z",
- "score": 90.6,
+ "updated": "2026-12-07T04:59:44.623Z",
+ "score": 90.3,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 85.9,
- "testers": 3621,
- "builds": 21,
+ "top3": 85.8,
+ "testers": 3638,
+ "builds": 22,
  "milestones": [
   {
    "label": "Exe runs",
@@ -58,8 +58,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 76.3,
-   "x": 76.3,
+   "score": 76.5,
+   "x": 76.5,
    "leader": false,
    "a": 66,
    "left": 60
@@ -94,8 +94,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 90.6,
-   "x": 90.6,
+   "score": 90.3,
+   "x": 90.3,
    "leader": true,
    "a": 90,
    "left": 84
