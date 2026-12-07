@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T18:48:32.187Z",
+ "updated": "2026-12-07T20:19:52.557Z",
  "score": 89.7,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 86.7,
- "testers": 3733,
- "builds": 21,
+ "top3": 87.8,
+ "testers": 3761,
+ "builds": 22,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,22 +47,13 @@
  ],
  "markers": [
   {
-   "name": "Darner",
-   "initials": "DA",
-   "score": 75.9,
-   "x": 75.9,
-   "leader": false,
-   "a": 60,
-   "left": 54
-  },
-  {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
    "score": 77.9,
    "x": 77.9,
    "leader": false,
-   "a": 66,
-   "left": 60
+   "a": 60,
+   "left": 54
   },
   {
    "name": "VIctory-xmem",
@@ -70,14 +61,23 @@
    "score": 79,
    "x": 79,
    "leader": false,
-   "a": 72,
-   "left": 66
+   "a": 66,
+   "left": 60
   },
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 81.7,
-   "x": 81.7,
+   "score": 82.4,
+   "x": 82.4,
+   "leader": false,
+   "a": 72,
+   "left": 66
+  },
+  {
+   "name": "Gimmzy",
+   "initials": "GI",
+   "score": 85.1,
+   "x": 85.1,
    "leader": false,
    "a": 78,
    "left": 72
