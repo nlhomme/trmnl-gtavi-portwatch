@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T09:35:44.783Z",
- "score": 89.2,
+ "updated": "2026-12-07T16:37:56.628Z",
+ "score": 89.3,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 85.5,
- "testers": 3684,
+ "top3": 85.6,
+ "testers": 3691,
  "builds": 21,
  "milestones": [
   {
@@ -58,20 +58,11 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 75.7,
-   "x": 75.7,
+   "score": 75.8,
+   "x": 75.8,
    "leader": false,
    "a": 66,
    "left": 60
-  },
-  {
-   "name": "VIctory-xmem",
-   "initials": "VI",
-   "score": 78.8,
-   "x": 78.8,
-   "leader": false,
-   "a": 72,
-   "left": 66
   },
   {
    "name": "ReVictory-RDNA3",
@@ -79,14 +70,23 @@
    "score": 78.9,
    "x": 78.9,
    "leader": false,
+   "a": 72,
+   "left": 66
+  },
+  {
+   "name": "VIctory-xmem",
+   "initials": "VI",
+   "score": 79.1,
+   "x": 79.1,
+   "leader": false,
    "a": 78,
    "left": 72
   },
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 88.4,
-   "x": 88.4,
+   "score": 88.5,
+   "x": 88.5,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 89.2,
-   "x": 89.2,
+   "score": 89.3,
+   "x": 89.3,
    "leader": true,
    "a": 90,
    "left": 84
@@ -103,7 +103,7 @@
  ],
  "pinned": {
   "name": "4lwayz",
-  "text": "W Mutahar",
-  "updated": "2026-12-06T22:38:30Z"
+  "text": "Portwatch labs was down for a few hours due to usage limits being broken, sorry guys, this shit be burning a hole in my pocket mayne",
+  "updated": "2026-12-07T16:33:19Z"
  }
 }
