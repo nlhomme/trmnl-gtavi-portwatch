@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T10:44:21.923Z",
- "score": 86.1,
- "leader": "victory-bogdy",
+ "updated": "2026-12-08T11:45:57.615Z",
+ "score": 89.2,
+ "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 81.1,
- "testers": 3956,
- "builds": 15,
+ "top3": 88,
+ "testers": 3964,
+ "builds": 23,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,55 +47,55 @@
  ],
  "markers": [
   {
-   "name": "longroad",
-   "initials": "LO",
-   "score": 75,
-   "x": 75,
+   "name": "ReVictory-RDNA3",
+   "initials": "RE",
+   "score": 78.4,
+   "x": 78.4,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "Darner",
-   "initials": "DA",
-   "score": 75.6,
-   "x": 75.6,
+   "name": "VIctory-xmem",
+   "initials": "VI",
+   "score": 78.9,
+   "x": 78.9,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "ReVIctory",
-   "initials": "RE",
-   "score": 75.9,
-   "x": 75.9,
+   "name": "Gimmzy",
+   "initials": "GI",
+   "score": 84.3,
+   "x": 84.3,
    "leader": false,
    "a": 72,
    "left": 66
-  },
-  {
-   "name": "ReVictory-RDNA3",
-   "initials": "RE",
-   "score": 78.3,
-   "x": 78.3,
-   "leader": false,
-   "a": 78,
-   "left": 72
-  },
-  {
-   "name": "VIctory-xmem",
-   "initials": "VI",
-   "score": 78.8,
-   "x": 78.8,
-   "leader": false,
-   "a": 84,
-   "left": 78
   },
   {
    "name": "victory-bogdy",
    "initials": "VI",
    "score": 86.1,
    "x": 86.1,
+   "leader": false,
+   "a": 78,
+   "left": 72
+  },
+  {
+   "name": "CNF",
+   "initials": "CN",
+   "score": 88.7,
+   "x": 88.7,
+   "leader": false,
+   "a": 84,
+   "left": 78
+  },
+  {
+   "name": "larp-amd",
+   "initials": "LA",
+   "score": 89.2,
+   "x": 89.2,
    "leader": true,
    "a": 90,
    "left": 84
@@ -103,7 +103,7 @@
  ],
  "pinned": {
   "name": "4lwayz",
-  "text": "Portwatch labs was down for a few hours due to usage limits being broken, sorry guys, this shit be burning a hole in my pocket mayne",
-  "updated": "2026-12-07T16:33:19Z"
+  "text": "Labs suffered a security breach in the last 2 hours but it's fixed, some builds were off of the site temporarily.",
+  "updated": "2026-12-08T11:25:44Z"
  }
 }
