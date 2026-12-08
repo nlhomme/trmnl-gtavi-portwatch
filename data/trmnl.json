@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T09:37:36.744Z",
- "score": 89.4,
- "leader": "larp-amd",
+ "updated": "2026-12-08T10:44:21.923Z",
+ "score": 86.1,
+ "leader": "victory-bogdy",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 88,
- "testers": 3955,
- "builds": 22,
+ "top3": 81.1,
+ "testers": 3956,
+ "builds": 15,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,13 +47,40 @@
  ],
  "markers": [
   {
+   "name": "longroad",
+   "initials": "LO",
+   "score": 75,
+   "x": 75,
+   "leader": false,
+   "a": 60,
+   "left": 54
+  },
+  {
+   "name": "Darner",
+   "initials": "DA",
+   "score": 75.6,
+   "x": 75.6,
+   "leader": false,
+   "a": 66,
+   "left": 60
+  },
+  {
+   "name": "ReVIctory",
+   "initials": "RE",
+   "score": 75.9,
+   "x": 75.9,
+   "leader": false,
+   "a": 72,
+   "left": 66
+  },
+  {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
    "score": 78.3,
    "x": 78.3,
    "leader": false,
-   "a": 60,
-   "left": 54
+   "a": 78,
+   "left": 72
   },
   {
    "name": "VIctory-xmem",
@@ -61,41 +88,14 @@
    "score": 78.8,
    "x": 78.8,
    "leader": false,
-   "a": 66,
-   "left": 60
-  },
-  {
-   "name": "Gimmzy",
-   "initials": "GI",
-   "score": 84.2,
-   "x": 84.2,
-   "leader": false,
-   "a": 72,
-   "left": 66
+   "a": 84,
+   "left": 78
   },
   {
    "name": "victory-bogdy",
    "initials": "VI",
    "score": 86.1,
    "x": 86.1,
-   "leader": false,
-   "a": 78,
-   "left": 72
-  },
-  {
-   "name": "CNF",
-   "initials": "CN",
-   "score": 88.6,
-   "x": 88.6,
-   "leader": false,
-   "a": 84,
-   "left": 78
-  },
-  {
-   "name": "larp-amd",
-   "initials": "LA",
-   "score": 89.4,
-   "x": 89.4,
    "leader": true,
    "a": 90,
    "left": 84
