@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T06:50:12.905Z",
- "score": 89.4,
+ "updated": "2026-12-08T08:17:19.595Z",
+ "score": 89.3,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 87.9,
- "testers": 3921,
+ "testers": 3944,
  "builds": 22,
  "milestones": [
   {
@@ -94,8 +94,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 89.4,
-   "x": 89.4,
+   "score": 89.3,
+   "x": 89.3,
    "leader": true,
    "a": 90,
    "left": 84
