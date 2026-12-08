@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T02:10:10.566Z",
- "score": 89,
+ "updated": "2026-12-08T03:24:23.960Z",
+ "score": 89.2,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 87.9,
- "testers": 3865,
+ "testers": 3883,
  "builds": 22,
  "milestones": [
   {
@@ -67,8 +67,8 @@
   {
    "name": "Gimmzy",
    "initials": "GI",
-   "score": 83.7,
-   "x": 83.7,
+   "score": 84.1,
+   "x": 84.1,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 88.6,
-   "x": 88.6,
+   "score": 88.5,
+   "x": 88.5,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 89,
-   "x": 89,
+   "score": 89.2,
+   "x": 89.2,
    "leader": true,
    "a": 90,
    "left": 84
