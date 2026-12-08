@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T14:23:16.805Z",
- "score": 89.4,
- "leader": "CNF",
+ "updated": "2026-12-08T15:39:21.713Z",
+ "score": 89.6,
+ "leader": "LarpCity",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 88,
- "testers": 3995,
- "builds": 22,
+ "top3": 88.1,
+ "testers": 4012,
+ "builds": 23,
  "milestones": [
   {
    "label": "Exe runs",
@@ -49,8 +49,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 79,
-   "x": 79,
+   "score": 78.9,
+   "x": 78.9,
    "leader": false,
    "a": 60,
    "left": 54
@@ -76,8 +76,8 @@
   {
    "name": "MiniXS",
    "initials": "MI",
-   "score": 86.2,
-   "x": 86.2,
+   "score": 86.1,
+   "x": 86.1,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,17 +85,17 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.5,
-   "x": 88.5,
+   "score": 88.7,
+   "x": 88.7,
    "leader": false,
    "a": 84,
    "left": 78
   },
   {
-   "name": "CNF",
-   "initials": "CN",
-   "score": 89.4,
-   "x": 89.4,
+   "name": "LarpCity",
+   "initials": "LA",
+   "score": 89.6,
+   "x": 89.6,
    "leader": true,
    "a": 90,
    "left": 84
