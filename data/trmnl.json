@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T11:45:57.615Z",
- "score": 89.2,
- "leader": "larp-amd",
+ "updated": "2026-12-08T12:53:11.988Z",
+ "score": 89.3,
+ "leader": "CNF",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 88,
- "testers": 3964,
+ "top3": 88.1,
+ "testers": 3980,
  "builds": 23,
  "milestones": [
   {
@@ -83,19 +83,19 @@
    "left": 72
   },
   {
-   "name": "CNF",
-   "initials": "CN",
-   "score": 88.7,
-   "x": 88.7,
+   "name": "larp-amd",
+   "initials": "LA",
+   "score": 88.9,
+   "x": 88.9,
    "leader": false,
    "a": 84,
    "left": 78
   },
   {
-   "name": "larp-amd",
-   "initials": "LA",
-   "score": 89.2,
-   "x": 89.2,
+   "name": "CNF",
+   "initials": "CN",
+   "score": 89.3,
+   "x": 89.3,
    "leader": true,
    "a": 90,
    "left": 84
@@ -103,7 +103,7 @@
  ],
  "pinned": {
   "name": "4lwayz",
-  "text": "Labs suffered a security breach in the last 2 hours but it's fixed, some builds were off of the site temporarily.",
-  "updated": "2026-12-08T11:25:44Z"
+  "text": "New MODS section on portwatch. We're assembling the biggest catalogue of all GTA6 PC Mods. If you like a certain mod, join the fluxer community and like/nominate your mod!",
+  "updated": "2026-12-08T12:49:09Z"
  }
 }
