@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T03:24:23.960Z",
- "score": 89.2,
+ "updated": "2026-12-08T04:39:17.199Z",
+ "score": 89.1,
  "leader": "larp-amd",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 87.9,
- "testers": 3883,
+ "top3": 87.8,
+ "testers": 3895,
  "builds": 22,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "ReVictory-RDNA3",
    "initials": "RE",
-   "score": 78,
-   "x": 78,
+   "score": 77.9,
+   "x": 77.9,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "Gimmzy",
    "initials": "GI",
-   "score": 84.1,
-   "x": 84.1,
+   "score": 84.3,
+   "x": 84.3,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "CNF",
    "initials": "CN",
-   "score": 88.5,
-   "x": 88.5,
+   "score": 88.3,
+   "x": 88.3,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 89.2,
-   "x": 89.2,
+   "score": 89.1,
+   "x": 89.1,
    "leader": true,
    "a": 90,
    "left": 84
