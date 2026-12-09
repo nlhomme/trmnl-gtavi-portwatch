@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T23:24:21.109Z",
+ "updated": "2026-12-09T00:32:43.166Z",
  "score": 88.8,
  "leader": "LarpCity",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 88.4,
- "testers": 4105,
+ "top3": 88.3,
+ "testers": 4112,
  "builds": 24,
  "milestones": [
   {
@@ -67,8 +67,8 @@
   {
    "name": "MiniXS",
    "initials": "MI",
-   "score": 86.4,
-   "x": 86.4,
+   "score": 86.3,
+   "x": 86.3,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.5,
-   "x": 88.5,
+   "score": 88.4,
+   "x": 88.4,
    "leader": false,
    "a": 84,
    "left": 78
