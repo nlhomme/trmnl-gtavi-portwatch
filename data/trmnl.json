@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T01:57:36.253Z",
- "score": 88.8,
+ "updated": "2026-12-09T03:14:24.758Z",
+ "score": 89,
  "leader": "LarpCity",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 88.5,
- "testers": 4128,
+ "testers": 4138,
  "builds": 24,
  "milestones": [
   {
@@ -94,8 +94,8 @@
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 88.8,
-   "x": 88.8,
+   "score": 89,
+   "x": 89,
    "leader": true,
    "a": 90,
    "left": 84
