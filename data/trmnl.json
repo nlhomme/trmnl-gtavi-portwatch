@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T08:53:54.420Z",
+ "updated": "2026-12-09T10:51:38.515Z",
  "score": 89.2,
  "leader": "LarpCity",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 88.6,
- "testers": 4185,
+ "testers": 4201,
  "builds": 24,
  "milestones": [
   {
@@ -67,8 +67,8 @@
   {
    "name": "MiniXS",
    "initials": "MI",
-   "score": 86.9,
-   "x": 86.9,
+   "score": 87.1,
+   "x": 87.1,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 88,
-   "x": 88,
+   "score": 88.2,
+   "x": 88.2,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.6,
-   "x": 88.6,
+   "score": 88.5,
+   "x": 88.5,
    "leader": false,
    "a": 84,
    "left": 78
