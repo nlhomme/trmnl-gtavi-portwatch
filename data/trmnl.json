@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T23:40:53.308Z",
- "score": 89.8,
+ "updated": "2026-12-10T00:57:49.086Z",
+ "score": 90,
  "leader": "LarpCity",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 88.7,
- "testers": 4306,
+ "testers": 4319,
  "builds": 6,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 80.6,
-   "x": 80.6,
+   "score": 80.2,
+   "x": 80.2,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,15 +58,15 @@
   {
    "name": "Gimmzy",
    "initials": "GI",
-   "score": 85.2,
-   "x": 85.2,
+   "score": 85.3,
+   "x": 85.3,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "MiniXS",
-   "initials": "MI",
+   "name": "victory-bogdy",
+   "initials": "VI",
    "score": 87.3,
    "x": 87.3,
    "leader": false,
@@ -74,8 +74,8 @@
    "left": 66
   },
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
+   "name": "MiniXS",
+   "initials": "MI",
    "score": 87.4,
    "x": 87.4,
    "leader": false,
@@ -85,8 +85,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.9,
-   "x": 88.9,
+   "score": 88.8,
+   "x": 88.8,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,12 +94,16 @@
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 89.8,
-   "x": 89.8,
+   "score": 90,
+   "x": 90,
    "leader": true,
    "a": 90,
    "left": 84
   }
  ],
- "pinned": null
+ "pinned": {
+  "name": "4lwayz",
+  "text": "If you're a mod developer claim your mod in the mods section or submit a new one! It's free visibility!",
+  "updated": "2026-12-10T00:26:28Z"
+ }
 }
