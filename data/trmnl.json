@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T14:33:20.252Z",
- "score": 90.7,
+ "updated": "2026-12-10T16:15:46.043Z",
+ "score": 90.8,
  "leader": "LarpCity",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 89.6,
- "testers": 4406,
+ "top3": 89.7,
+ "testers": 4420,
  "builds": 6,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 80,
-   "x": 80,
+   "score": 80.1,
+   "x": 80.1,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "Gimmzy",
    "initials": "GI",
-   "score": 85.8,
-   "x": 85.8,
+   "score": 85.7,
+   "x": 85.7,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.6,
-   "x": 88.6,
+   "score": 88.7,
+   "x": 88.7,
    "leader": false,
    "a": 78,
    "left": 72
@@ -94,8 +94,8 @@
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 90.7,
-   "x": 90.7,
+   "score": 90.8,
+   "x": 90.8,
    "leader": true,
    "a": 90,
    "left": 84
