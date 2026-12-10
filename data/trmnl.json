@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T22:30:42.378Z",
+ "updated": "2026-12-09T23:40:53.308Z",
  "score": 89.8,
  "leader": "LarpCity",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 88.5,
- "testers": 4293,
+ "top3": 88.7,
+ "testers": 4306,
  "builds": 6,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "VIctory-xmem",
    "initials": "VI",
-   "score": 79.9,
-   "x": 79.9,
+   "score": 80.6,
+   "x": 80.6,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "MiniXS",
    "initials": "MI",
-   "score": 87,
-   "x": 87,
+   "score": 87.3,
+   "x": 87.3,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 87.1,
-   "x": 87.1,
+   "score": 87.4,
+   "x": 87.4,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.7,
-   "x": 88.7,
+   "score": 88.9,
+   "x": 88.9,
    "leader": false,
    "a": 84,
    "left": 78
@@ -101,9 +101,5 @@
    "left": 84
   }
  ],
- "pinned": {
-  "name": "4lwayz",
-  "text": "Rockstar handing out DMCA's like candy. Literally haven't done anything wrong",
-  "updated": "2026-12-09T15:39:37Z"
- }
+ "pinned": null
 }
