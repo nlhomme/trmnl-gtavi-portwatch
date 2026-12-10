@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T20:52:33.698Z",
+ "updated": "2026-12-10T22:21:00.417Z",
  "score": 90.3,
  "leader": "LarpCity",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 89.2,
- "testers": 4467,
+ "top3": 88.8,
+ "testers": 4482,
  "builds": 7,
  "milestones": [
   {
@@ -67,24 +67,24 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 86.6,
-   "x": 86.6,
+   "score": 86.7,
+   "x": 86.7,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "larp-amd",
-   "initials": "LA",
-   "score": 88.6,
-   "x": 88.6,
+   "name": "MiniXS",
+   "initials": "MI",
+   "score": 87.5,
+   "x": 87.5,
    "leader": false,
    "a": 78,
    "left": 72
   },
   {
-   "name": "MiniXS",
-   "initials": "MI",
+   "name": "larp-amd",
+   "initials": "LA",
    "score": 88.6,
    "x": 88.6,
    "leader": false,
