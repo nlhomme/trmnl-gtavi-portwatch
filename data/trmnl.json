@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T20:52:32.258Z",
+ "updated": "2026-12-11T21:52:31.524Z",
  "score": 92.1,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 90.9,
- "testers": 4655,
+ "testers": 4669,
  "builds": 9,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "larp-xmem",
    "initials": "LA",
-   "score": 87,
-   "x": 87,
+   "score": 86.9,
+   "x": 86.9,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.2,
-   "x": 88.2,
+   "score": 88.1,
+   "x": 88.1,
    "leader": false,
    "a": 72,
    "left": 66
