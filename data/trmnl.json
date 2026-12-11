@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T10:05:37.832Z",
+ "updated": "2026-12-11T11:40:35.028Z",
  "score": 92.2,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 90.5,
- "testers": 4549,
+ "testers": 4563,
  "builds": 7,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 85.6,
-   "x": 85.6,
+   "score": 85.5,
+   "x": 85.5,
    "leader": false,
    "a": 60,
    "left": 54
@@ -85,8 +85,8 @@
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 90.6,
-   "x": 90.6,
+   "score": 90.7,
+   "x": 90.7,
    "leader": false,
    "a": 84,
    "left": 78
