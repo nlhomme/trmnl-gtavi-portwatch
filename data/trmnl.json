@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T11:40:35.028Z",
+ "updated": "2026-12-11T13:02:36.844Z",
  "score": 92.2,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 90.5,
- "testers": 4563,
+ "top3": 90.6,
+ "testers": 4577,
  "builds": 7,
  "milestones": [
   {
@@ -47,37 +47,37 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 85.5,
-   "x": 85.5,
+   "name": "Gimmzy",
+   "initials": "GI",
+   "score": 85.6,
+   "x": 85.6,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "Gimmzy",
-   "initials": "GI",
-   "score": 85.7,
-   "x": 85.7,
+   "name": "victory-bogdy",
+   "initials": "VI",
+   "score": 85.6,
+   "x": 85.6,
    "leader": false,
    "a": 66,
    "left": 60
-  },
-  {
-   "name": "MiniXS",
-   "initials": "MI",
-   "score": 87.7,
-   "x": 87.7,
-   "leader": false,
-   "a": 72,
-   "left": 66
   },
   {
    "name": "larp-amd",
    "initials": "LA",
    "score": 88.6,
    "x": 88.6,
+   "leader": false,
+   "a": 72,
+   "left": 66
+  },
+  {
+   "name": "MiniXS",
+   "initials": "MI",
+   "score": 88.8,
+   "x": 88.8,
    "leader": false,
    "a": 78,
    "left": 72
