@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T06:14:05.916Z",
- "score": 93.6,
+ "updated": "2026-12-11T08:18:23.653Z",
+ "score": 95.2,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 90.9,
- "testers": 4530,
+ "top3": 91.3,
+ "testers": 4540,
  "builds": 7,
  "milestones": [
   {
@@ -76,8 +76,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.7,
-   "x": 88.7,
+   "score": 88.2,
+   "x": 88.2,
    "leader": false,
    "a": 78,
    "left": 72
@@ -94,8 +94,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 93.6,
-   "x": 93.6,
+   "score": 95.2,
+   "x": 95.2,
    "leader": true,
    "a": 90,
    "left": 84
