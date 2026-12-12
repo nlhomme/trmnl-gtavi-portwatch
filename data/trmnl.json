@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T05:52:31.633Z",
- "score": 92.4,
+ "updated": "2026-12-12T06:52:31.433Z",
+ "score": 93.2,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91,
- "testers": 4710,
+ "top3": 91.3,
+ "testers": 4717,
  "builds": 9,
  "milestones": [
   {
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 84.7,
-   "x": 84.7,
+   "name": "Gimmzy",
+   "initials": "GI",
+   "score": 85,
+   "x": 85,
    "leader": false,
    "a": 60,
    "left": 54
@@ -94,8 +94,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 92.4,
-   "x": 92.4,
+   "score": 93.2,
+   "x": 93.2,
    "leader": true,
    "a": 90,
    "left": 84
