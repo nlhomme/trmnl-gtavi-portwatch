@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T15:52:32.364Z",
+ "updated": "2026-12-12T16:52:32.609Z",
  "score": 93.6,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91.3,
- "testers": 4774,
+ "top3": 91.4,
+ "testers": 4787,
  "builds": 9,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "larp-xmem",
    "initials": "LA",
-   "score": 86.7,
-   "x": 86.7,
+   "score": 86.8,
+   "x": 86.8,
    "leader": false,
    "a": 66,
    "left": 60
@@ -74,8 +74,8 @@
    "left": 66
   },
   {
-   "name": "LarpCity",
-   "initials": "LA",
+   "name": "MiniXS",
+   "initials": "MI",
    "score": 90.2,
    "x": 90.2,
    "leader": false,
@@ -83,10 +83,10 @@
    "left": 72
   },
   {
-   "name": "MiniXS",
-   "initials": "MI",
-   "score": 90.2,
-   "x": 90.2,
+   "name": "LarpCity",
+   "initials": "LA",
+   "score": 90.3,
+   "x": 90.3,
    "leader": false,
    "a": 84,
    "left": 78
