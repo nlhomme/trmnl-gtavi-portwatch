@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T08:52:22.660Z",
+ "updated": "2026-12-12T09:52:31.940Z",
  "score": 93.2,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91.2,
- "testers": 4729,
+ "top3": 91.3,
+ "testers": 4733,
  "builds": 9,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Gimmzy",
    "initials": "GI",
-   "score": 85.2,
-   "x": 85.2,
+   "score": 85.3,
+   "x": 85.3,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,8 +58,8 @@
   {
    "name": "larp-xmem",
    "initials": "LA",
-   "score": 86.8,
-   "x": 86.8,
+   "score": 86.7,
+   "x": 86.7,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,24 +67,24 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.1,
-   "x": 88.1,
+   "score": 88,
+   "x": 88,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "MiniXS",
-   "initials": "MI",
-   "score": 90.2,
-   "x": 90.2,
+   "name": "LarpCity",
+   "initials": "LA",
+   "score": 90.3,
+   "x": 90.3,
    "leader": false,
    "a": 78,
    "left": 72
   },
   {
-   "name": "LarpCity",
-   "initials": "LA",
+   "name": "MiniXS",
+   "initials": "MI",
    "score": 90.3,
    "x": 90.3,
    "leader": false,
