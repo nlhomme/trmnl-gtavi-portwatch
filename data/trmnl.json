@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T20:52:22.026Z",
+ "updated": "2026-12-12T21:52:32.717Z",
  "score": 93.8,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91.6,
- "testers": 4842,
+ "top3": 91,
+ "testers": 4852,
  "builds": 9,
  "milestones": [
   {
@@ -47,46 +47,46 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 86.4,
-   "x": 86.4,
-   "leader": false,
-   "a": 60,
-   "left": 54
-  },
-  {
    "name": "larp-xmem",
    "initials": "LA",
    "score": 86.9,
    "x": 86.9,
    "leader": false,
-   "a": 66,
-   "left": 60
+   "a": 60,
+   "left": 54
   },
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 87.9,
-   "x": 87.9,
+   "score": 88,
+   "x": 88,
+   "leader": false,
+   "a": 66,
+   "left": 60
+  },
+  {
+   "name": "victory-bogdy",
+   "initials": "VI",
+   "score": 88.5,
+   "x": 88.5,
    "leader": false,
    "a": 72,
    "left": 66
+  },
+  {
+   "name": "MiniXS",
+   "initials": "MI",
+   "score": 88.7,
+   "x": 88.7,
+   "leader": false,
+   "a": 78,
+   "left": 72
   },
   {
    "name": "LarpCity",
    "initials": "LA",
    "score": 90.5,
    "x": 90.5,
-   "leader": false,
-   "a": 78,
-   "left": 72
-  },
-  {
-   "name": "MiniXS",
-   "initials": "MI",
-   "score": 90.6,
-   "x": 90.6,
    "leader": false,
    "a": 84,
    "left": 78
