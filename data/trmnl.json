@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T22:52:30.025Z",
- "score": 92.1,
+ "updated": "2026-12-11T23:52:31.670Z",
+ "score": 91.9,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 90.9,
- "testers": 4681,
+ "testers": 4688,
  "builds": 9,
  "milestones": [
   {
@@ -94,8 +94,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 92.1,
-   "x": 92.1,
+   "score": 91.9,
+   "x": 91.9,
    "leader": true,
    "a": 90,
    "left": 84
