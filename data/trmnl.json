@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T07:52:18.269Z",
+ "updated": "2026-12-12T08:52:22.660Z",
  "score": 93.2,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91.3,
- "testers": 4718,
+ "top3": 91.2,
+ "testers": 4729,
  "builds": 9,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Gimmzy",
    "initials": "GI",
-   "score": 85.1,
-   "x": 85.1,
+   "score": 85.2,
+   "x": 85.2,
    "leader": false,
    "a": 60,
    "left": 54
@@ -85,8 +85,8 @@
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 90.4,
-   "x": 90.4,
+   "score": 90.3,
+   "x": 90.3,
    "leader": false,
    "a": 84,
    "left": 78
