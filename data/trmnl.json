@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T14:52:18.753Z",
+ "updated": "2026-12-13T15:52:10.270Z",
  "score": 93.8,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91.1,
- "testers": 4997,
- "builds": 11,
+ "top3": 91,
+ "testers": 5008,
+ "builds": 12,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,13 +47,22 @@
  ],
  "markers": [
   {
+   "name": "larp-xmem",
+   "initials": "LA",
+   "score": 87.2,
+   "x": 87.2,
+   "leader": false,
+   "a": 60,
+   "left": 54
+  },
+  {
    "name": "ReVive",
    "initials": "RE",
    "score": 87.4,
    "x": 87.4,
    "leader": false,
-   "a": 60,
-   "left": 54
+   "a": 66,
+   "left": 60
   },
   {
    "name": "larp-amd",
@@ -61,8 +70,8 @@
    "score": 88.2,
    "x": 88.2,
    "leader": false,
-   "a": 66,
-   "left": 60
+   "a": 72,
+   "left": 66
   },
   {
    "name": "MiniXS",
@@ -70,23 +79,14 @@
    "score": 88.7,
    "x": 88.7,
    "leader": false,
-   "a": 72,
-   "left": 66
-  },
-  {
-   "name": "kestrel-next",
-   "initials": "KE",
-   "score": 89,
-   "x": 89,
-   "leader": false,
    "a": 78,
    "left": 72
   },
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 90.5,
-   "x": 90.5,
+   "score": 90.4,
+   "x": 90.4,
    "leader": false,
    "a": 84,
    "left": 78
