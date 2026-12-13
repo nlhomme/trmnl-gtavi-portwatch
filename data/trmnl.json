@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T06:52:17.703Z",
+ "updated": "2026-12-13T07:52:32.084Z",
  "score": 93.8,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 90.9,
- "testers": 4921,
+ "testers": 4924,
  "builds": 9,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Gimmzy",
    "initials": "GI",
-   "score": 85.5,
-   "x": 85.5,
+   "score": 85.4,
+   "x": 85.4,
    "leader": false,
    "a": 60,
    "left": 54
