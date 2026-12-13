@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T10:52:11.206Z",
+ "updated": "2026-12-13T11:52:24.028Z",
  "score": 93.8,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 91,
- "testers": 4945,
+ "testers": 4953,
  "builds": 9,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Gimmzy",
    "initials": "GI",
-   "score": 85.4,
-   "x": 85.4,
+   "score": 85.3,
+   "x": 85.3,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,8 +58,8 @@
   {
    "name": "larp-xmem",
    "initials": "LA",
-   "score": 87.2,
-   "x": 87.2,
+   "score": 87.3,
+   "x": 87.3,
    "leader": false,
    "a": 66,
    "left": 60
