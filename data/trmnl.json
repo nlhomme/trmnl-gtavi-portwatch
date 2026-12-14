@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T21:52:32.130Z",
+ "updated": "2026-12-14T22:52:30.114Z",
  "score": 93.3,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91.8,
- "testers": 5250,
+ "top3": 91.7,
+ "testers": 5262,
  "builds": 13,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 89.6,
-   "x": 89.6,
+   "score": 89.5,
+   "x": 89.5,
    "leader": false,
    "a": 66,
    "left": 60
@@ -76,8 +76,8 @@
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 90.7,
-   "x": 90.7,
+   "score": 90.5,
+   "x": 90.5,
    "leader": false,
    "a": 78,
    "left": 72
