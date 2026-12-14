@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T00:52:32.290Z",
+ "updated": "2026-12-14T01:37:23.094Z",
  "score": 93.3,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91.1,
- "testers": 5101,
- "builds": 13,
+ "top3": 91.2,
+ "testers": 5108,
+ "builds": 12,
  "milestones": [
   {
    "label": "Exe runs",
@@ -58,8 +58,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 88.1,
-   "x": 88.1,
+   "score": 88.2,
+   "x": 88.2,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "MiniXS",
    "initials": "MI",
-   "score": 88.7,
-   "x": 88.7,
+   "score": 88.8,
+   "x": 88.8,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "vodka-rdna",
    "initials": "VO",
-   "score": 89.5,
-   "x": 89.5,
+   "score": 89.8,
+   "x": 89.8,
    "leader": false,
    "a": 78,
    "left": 72
