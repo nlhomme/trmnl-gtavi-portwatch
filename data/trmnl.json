@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T01:52:32.341Z",
+ "updated": "2026-12-14T02:52:31.714Z",
  "score": 93.3,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 90.9,
- "testers": 5109,
+ "testers": 5114,
  "builds": 12,
  "milestones": [
   {
@@ -67,8 +67,8 @@
   {
    "name": "MiniXS",
    "initials": "MI",
-   "score": 88.8,
-   "x": 88.8,
+   "score": 88.7,
+   "x": 88.7,
    "leader": false,
    "a": 72,
    "left": 66
