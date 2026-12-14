@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T06:52:25.177Z",
+ "updated": "2026-12-14T07:52:31.323Z",
  "score": 93.3,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 91.6,
- "testers": 5147,
+ "testers": 5159,
  "builds": 12,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "ReVive",
    "initials": "RE",
-   "score": 88.3,
-   "x": 88.3,
+   "score": 87.9,
+   "x": 87.9,
    "leader": false,
    "a": 60,
    "left": 54
@@ -85,8 +85,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 91,
-   "x": 91,
+   "score": 90.9,
+   "x": 90.9,
    "leader": false,
    "a": 84,
    "left": 78
