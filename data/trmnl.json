@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T12:52:08.980Z",
+ "updated": "2026-12-14T13:52:32.068Z",
  "score": 93.3,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 91.7,
- "testers": 5187,
+ "testers": 5196,
  "builds": 12,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "MiniXS",
    "initials": "MI",
-   "score": 88.5,
-   "x": 88.5,
+   "score": 88.6,
+   "x": 88.6,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "vodka-rdna",
    "initials": "VO",
-   "score": 89.8,
-   "x": 89.8,
+   "score": 89.5,
+   "x": 89.5,
    "leader": false,
    "a": 72,
    "left": 66
