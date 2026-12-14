@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T08:52:27.671Z",
+ "updated": "2026-12-14T09:52:32.761Z",
  "score": 93.6,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91.7,
- "testers": 5162,
+ "top3": 91.8,
+ "testers": 5171,
  "builds": 12,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "ReVive",
    "initials": "RE",
-   "score": 88.2,
-   "x": 88.2,
+   "score": 88.1,
+   "x": 88.1,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "vodka-rdna",
    "initials": "VO",
-   "score": 88.9,
-   "x": 88.9,
+   "score": 89.5,
+   "x": 89.5,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 90.9,
-   "x": 90.9,
+   "score": 91.2,
+   "x": 91.2,
    "leader": false,
    "a": 84,
    "left": 78
