@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T23:52:32.192Z",
+ "updated": "2026-12-15T00:52:32.050Z",
  "score": 93.3,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 91.8,
- "testers": 5272,
+ "testers": 5275,
  "builds": 14,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 88.8,
-   "x": 88.8,
+   "score": 88.7,
+   "x": 88.7,
    "leader": false,
    "a": 66,
    "left": 60
@@ -76,8 +76,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 90.6,
-   "x": 90.6,
+   "score": 90.8,
+   "x": 90.8,
    "leader": false,
    "a": 78,
    "left": 72
