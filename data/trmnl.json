@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T21:52:32.308Z",
- "score": 97.2,
+ "updated": "2026-12-15T22:52:32.398Z",
+ "score": 96.4,
  "leader": "victory-bogdy",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 94.1,
- "testers": 5410,
+ "top3": 93.8,
+ "testers": 5416,
  "builds": 11,
  "milestones": [
   {
@@ -67,8 +67,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 91,
-   "x": 91,
+   "score": 90.9,
+   "x": 90.9,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "vodka-rdna",
    "initials": "VO",
-   "score": 92.2,
-   "x": 92.2,
+   "score": 91.9,
+   "x": 91.9,
    "leader": false,
    "a": 78,
    "left": 72
@@ -94,8 +94,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 97.2,
-   "x": 97.2,
+   "score": 96.4,
+   "x": 96.4,
    "leader": true,
    "a": 90,
    "left": 84
