@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T13:52:24.692Z",
+ "updated": "2026-12-16T14:52:31.949Z",
  "score": 92.7,
  "leader": "victory-bogdy",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 91,
- "testers": 2600,
+ "top3": 91.1,
+ "testers": 2606,
  "builds": 7,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 86,
-   "x": 86,
+   "score": 86.1,
+   "x": 86.1,
    "leader": false,
    "a": 60,
    "left": 54
@@ -76,8 +76,8 @@
   {
    "name": "vodka-rdna",
    "initials": "VO",
-   "score": 89.5,
-   "x": 89.5,
+   "score": 89.7,
+   "x": 89.7,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 90.8,
-   "x": 90.8,
+   "score": 90.9,
+   "x": 90.9,
    "leader": false,
    "a": 84,
    "left": 78
