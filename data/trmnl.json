@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T23:52:16.297Z",
- "score": 96.4,
+ "updated": "2026-12-16T00:54:15.670Z",
+ "score": 92.9,
  "leader": "victory-bogdy",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 93.5,
- "testers": 5422,
- "builds": 11,
+ "top3": 90.9,
+ "testers": 2520,
+ "builds": 9,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,19 +47,19 @@
  ],
  "markers": [
   {
-   "name": "DarlingLucia",
-   "initials": "DA",
-   "score": 88.2,
-   "x": 88.2,
+   "name": "larp-xmem",
+   "initials": "LA",
+   "score": 87,
+   "x": 87,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "LarpCity",
-   "initials": "LA",
-   "score": 89.5,
-   "x": 89.5,
+   "name": "ReVive",
+   "initials": "RE",
+   "score": 88.7,
+   "x": 88.7,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,26 +67,26 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 90.9,
-   "x": 90.9,
+   "score": 88.8,
+   "x": 88.8,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "vodka-rdna",
+   "name": "vodka",
    "initials": "VO",
-   "score": 91,
-   "x": 91,
+   "score": 89.9,
+   "x": 89.9,
    "leader": false,
    "a": 78,
    "left": 72
   },
   {
-   "name": "vodka",
+   "name": "vodka-rdna",
    "initials": "VO",
-   "score": 93,
-   "x": 93,
+   "score": 90,
+   "x": 90,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 96.4,
-   "x": 96.4,
+   "score": 92.9,
+   "x": 92.9,
    "leader": true,
    "a": 90,
    "left": 84
@@ -103,7 +103,7 @@
  ],
  "pinned": {
   "name": "4lwayz",
-  "text": "Kelvaroq is the best build right now in my opinion just private for now. Best launcher and in-game overlay I've seen so far and the team is very professional!",
-  "updated": "2026-12-11T18:27:33Z"
+  "text": "Ok so I've decided to remove RT off builds from the race so every build from now on is only scored on RT on, also a lot of people have been abusing our community testing system to push fake builds,…",
+  "updated": "2026-12-16T00:37:35Z"
  }
 }
