@@ -16,8 +16,12 @@ const MILESTONES = [
   ['playable', 'Playable', 50], ['complete', 'Complete', 100],
 ].map(([key, label, at]) => ({ key, label, at: key === 'complete' ? 100 : Math.round((at * LADDER_SHARE) / 5) / 10 }));
 
-// One ray-tracing mode of a build, or null when it does not count: the site's modeView + modeCounts.
+// One ray-tracing mode of a build, or null when it does not count: the site's modeCounts.
+// Since 2026-12-16 RT is always on; 'off' returns null (rtMode('off') = null in lab-engine.js).
+// A burst-mode build (too many new-account reports) waits off the bar (modeUnderReview).
 function modeOf(b, mode) {
+  if (mode === 'off') return null; // RT off was removed on 2026-12-16
+  if (b.burst) return null; // burst-flagged builds wait off the bar until established accounts outnumber them
   const m = b.modes?.[mode];
   const main = b.rt === mode; // the main entry is the build's better-scoring mode
   if (!main && !(m?.testers > 0)) return null;
@@ -49,7 +53,7 @@ export function transform(community, tracker, pinned) {
   const nuked = new Set(tracker.nukedBuilds.map((n) => n.lab).filter(Boolean));
   const ranked = Object.entries(community.builds)
     .filter(([id, b]) => (b.status ?? 'testing') === 'testing' && !nuked.has(id))
-    .map(([, b]) => ['on', 'off'].map((m) => modeOf(b, m)).filter(Boolean).sort((a, c) => c.score - a.score || c.testers - a.testers)[0])
+    .map(([, b]) => ['on'].map((m) => modeOf(b, m)).filter(Boolean).sort((a, c) => c.score - a.score || c.testers - a.testers)[0])
     .filter(Boolean)
     .sort((a, b) => b.score - a.score || b.testers - a.testers);
   const leader = ranked[0];
