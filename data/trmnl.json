@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:52:12.363Z",
+ "updated": "2026-12-17T19:52:14.290Z",
  "score": 92.6,
- "leader": "vodka",
+ "leader": "victory-bogdy",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 92.3,
- "testers": 2790,
+ "testers": 2799,
  "builds": 9,
  "milestones": [
   {
@@ -67,8 +67,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 90.1,
-   "x": 90.1,
+   "score": 90,
+   "x": 90,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,9 +85,9 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 92.6,
-   "x": 92.6,
-   "leader": true,
+   "score": 92.5,
+   "x": 92.5,
+   "leader": false,
    "a": 84,
    "left": 78
   },
@@ -96,7 +96,7 @@
    "initials": "VI",
    "score": 92.6,
    "x": 92.6,
-   "leader": false,
+   "leader": true,
    "a": 90,
    "left": 84
   }
