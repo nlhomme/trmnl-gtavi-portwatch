@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T01:52:27.960Z",
+ "updated": "2026-12-17T02:52:10.846Z",
  "score": 93.3,
  "leader": "victory-bogdy",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 91.8,
- "testers": 2700,
+ "testers": 2704,
  "builds": 9,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "ReVive",
    "initials": "RE",
-   "score": 88,
-   "x": 88,
+   "score": 87.9,
+   "x": 87.9,
    "leader": false,
    "a": 60,
    "left": 54
@@ -102,8 +102,8 @@
   }
  ],
  "pinned": {
-  "name": "4lwayz",
-  "text": "Build devs, claim your builds! Hit Claim on your build's card, sign in with Fluxer and put your PortWatch code in your repo. You get a verified tick, your own description and screenshots on the card,…",
-  "updated": "2026-12-16T22:40:13Z"
+  "name": "nullish",
+  "text": "hello! i'm nullishcat, or nullish for short. you might know me from the server as the main admin (or from somewhere else 🤐) but now i am also a dev for the site ^^ we've already made some big…",
+  "updated": "2026-12-17T02:53:00Z"
  }
 }
