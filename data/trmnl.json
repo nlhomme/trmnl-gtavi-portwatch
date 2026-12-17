@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T16:52:32.288Z",
+ "updated": "2026-12-17T17:52:31.603Z",
  "score": 92.5,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 92.2,
- "testers": 2772,
- "builds": 10,
+ "testers": 2781,
+ "builds": 9,
  "milestones": [
   {
    "label": "Exe runs",
@@ -49,8 +49,8 @@
   {
    "name": "clancy-larp",
    "initials": "CL",
-   "score": 88.5,
-   "x": 88.5,
+   "score": 88.6,
+   "x": 88.6,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,8 +58,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 89.1,
-   "x": 89.1,
+   "score": 89.3,
+   "x": 89.3,
    "leader": false,
    "a": 66,
    "left": 60
