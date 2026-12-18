@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T20:37:08.696Z",
+ "updated": "2026-12-18T20:52:31.814Z",
  "score": 97.8,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 94.3,
- "testers": 2932,
- "builds": 13,
+ "testers": 2931,
+ "builds": 14,
  "milestones": [
   {
    "label": "Exe runs",
@@ -85,8 +85,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 93.2,
-   "x": 93.2,
+   "score": 93.1,
+   "x": 93.1,
    "leader": false,
    "a": 84,
    "left": 78
