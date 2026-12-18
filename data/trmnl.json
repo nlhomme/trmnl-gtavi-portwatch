@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T16:22:16.382Z",
- "score": 93,
- "leader": "vodka",
+ "updated": "2026-12-18T16:52:31.237Z",
+ "score": 95.3,
+ "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 92.5,
- "testers": 2891,
- "builds": 11,
+ "top3": 93.6,
+ "testers": 2897,
+ "builds": 12,
  "milestones": [
   {
    "label": "Exe runs",
@@ -49,8 +49,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 89.6,
-   "x": 89.6,
+   "score": 89.7,
+   "x": 89.7,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,20 +58,11 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 89.8,
-   "x": 89.8,
+   "score": 90.2,
+   "x": 90.2,
    "leader": false,
    "a": 66,
    "left": 60
-  },
-  {
-   "name": "larp-more-better",
-   "initials": "LA",
-   "score": 90.1,
-   "x": 90.1,
-   "leader": false,
-   "a": 72,
-   "left": 66
   },
   {
    "name": "victory-bogdy",
@@ -79,8 +70,8 @@
    "score": 92.2,
    "x": 92.2,
    "leader": false,
-   "a": 78,
-   "left": 72
+   "a": 72,
+   "left": 66
   },
   {
    "name": "vodka-rdna",
@@ -88,14 +79,23 @@
    "score": 92.4,
    "x": 92.4,
    "leader": false,
-   "a": 84,
-   "left": 78
+   "a": 78,
+   "left": 72
   },
   {
    "name": "vodka",
    "initials": "VO",
    "score": 93,
    "x": 93,
+   "leader": false,
+   "a": 84,
+   "left": 78
+  },
+  {
+   "name": "PengVIn",
+   "initials": "PE",
+   "score": 95.3,
+   "x": 95.3,
    "leader": true,
    "a": 90,
    "left": 84
