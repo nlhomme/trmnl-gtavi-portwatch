@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T00:52:04.259Z",
- "score": 93,
+ "updated": "2026-12-18T01:52:13.268Z",
+ "score": 92.7,
  "leader": "victory-bogdy",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 92.3,
- "testers": 2825,
+ "testers": 2833,
  "builds": 9,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "clancy-larp",
    "initials": "CL",
-   "score": 89.1,
-   "x": 89.1,
+   "score": 88.1,
+   "x": 88.1,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,8 +58,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 89.3,
-   "x": 89.3,
+   "score": 89.4,
+   "x": 89.4,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 89.9,
-   "x": 89.9,
+   "score": 90,
+   "x": 90,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 92.2,
-   "x": 92.2,
+   "score": 92.3,
+   "x": 92.3,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 93,
-   "x": 93,
+   "score": 92.7,
+   "x": 92.7,
    "leader": true,
    "a": 90,
    "left": 84
