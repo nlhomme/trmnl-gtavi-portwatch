@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T09:52:29.134Z",
+ "updated": "2026-12-18T10:07:14.987Z",
  "score": 92.6,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 92.2,
- "testers": 2853,
+ "testers": 2857,
  "builds": 10,
  "milestones": [
   {
@@ -56,19 +56,19 @@
    "left": 54
   },
   {
-   "name": "DarlingLucia",
-   "initials": "DA",
-   "score": 89.6,
-   "x": 89.6,
+   "name": "larp-more-better",
+   "initials": "LA",
+   "score": 89.5,
+   "x": 89.5,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "larp-more-better",
-   "initials": "LA",
-   "score": 89.9,
-   "x": 89.9,
+   "name": "DarlingLucia",
+   "initials": "DA",
+   "score": 89.6,
+   "x": 89.6,
    "leader": false,
    "a": 72,
    "left": 66
