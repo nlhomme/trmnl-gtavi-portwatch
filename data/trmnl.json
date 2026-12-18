@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T13:52:31.917Z",
+ "updated": "2026-12-18T14:52:22.960Z",
  "score": 93.1,
  "leader": "vodka",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 92.5,
- "testers": 2876,
+ "testers": 2881,
  "builds": 11,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 89.8,
-   "x": 89.8,
+   "score": 89.7,
+   "x": 89.7,
    "leader": false,
    "a": 66,
    "left": 60
