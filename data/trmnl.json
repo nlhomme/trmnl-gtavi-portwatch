@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T06:52:29.014Z",
- "score": 98,
+ "updated": "2026-12-19T07:52:31.737Z",
+ "score": 97.8,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 94.5,
- "testers": 2997,
+ "testers": 3005,
  "builds": 13,
  "milestones": [
   {
@@ -56,28 +56,28 @@
    "left": 54
   },
   {
-   "name": "larp-more-better",
-   "initials": "LA",
-   "score": 91.6,
-   "x": 91.6,
+   "name": "vodka-rdna",
+   "initials": "VO",
+   "score": 91.5,
+   "x": 91.5,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "vodka-rdna",
-   "initials": "VO",
-   "score": 91.8,
-   "x": 91.8,
+   "name": "victory-bogdy",
+   "initials": "VI",
+   "score": 92.5,
+   "x": 92.5,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 92.4,
-   "x": 92.4,
+   "name": "larp-more-better",
+   "initials": "LA",
+   "score": 92.7,
+   "x": 92.7,
    "leader": false,
    "a": 78,
    "left": 72
@@ -94,8 +94,8 @@
   {
    "name": "PengVIn",
    "initials": "PE",
-   "score": 98,
-   "x": 98,
+   "score": 97.8,
+   "x": 97.8,
    "leader": true,
    "a": 90,
    "left": 84
