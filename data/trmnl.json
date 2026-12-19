@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T21:37:31.988Z",
+ "updated": "2026-12-19T21:52:31.873Z",
  "score": 96.9,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 94.6,
- "testers": 3088,
+ "testers": 3089,
  "builds": 12,
  "milestones": [
   {
@@ -47,8 +47,8 @@
  ],
  "markers": [
   {
-   "name": "DarlingLucia",
-   "initials": "DA",
+   "name": "larp-amd",
+   "initials": "LA",
    "score": 90.7,
    "x": 90.7,
    "leader": false,
