@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T11:52:31.828Z",
+ "updated": "2026-12-20T12:52:06.469Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 94.7,
- "testers": 3146,
+ "testers": 3150,
  "builds": 12,
  "milestones": [
   {
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "DarlingLucia",
-   "initials": "DA",
-   "score": 90.4,
-   "x": 90.4,
+   "name": "larp-amd",
+   "initials": "LA",
+   "score": 90.3,
+   "x": 90.3,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 92.5,
-   "x": 92.5,
+   "score": 92.4,
+   "x": 92.4,
    "leader": false,
    "a": 72,
    "left": 66
@@ -85,8 +85,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 93.6,
-   "x": 93.6,
+   "score": 93.5,
+   "x": 93.5,
    "leader": false,
    "a": 84,
    "left": 78
