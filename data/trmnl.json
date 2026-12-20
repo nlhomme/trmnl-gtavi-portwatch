@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T23:52:31.369Z",
+ "updated": "2026-12-20T00:07:31.511Z",
  "score": 96.9,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 94.7,
- "testers": 3103,
+ "testers": 3105,
  "builds": 12,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "larp-amd",
    "initials": "LA",
-   "score": 90.7,
-   "x": 90.7,
+   "score": 90.6,
+   "x": 90.6,
    "leader": false,
    "a": 60,
    "left": 54
@@ -85,8 +85,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.7,
-   "x": 93.7,
+   "score": 93.9,
+   "x": 93.9,
    "leader": false,
    "a": 84,
    "left": 78
