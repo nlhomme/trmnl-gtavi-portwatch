@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T00:07:31.511Z",
+ "updated": "2026-12-20T00:52:31.684Z",
  "score": 96.9,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 94.7,
- "testers": 3105,
+ "testers": 3108,
  "builds": 12,
  "milestones": [
   {
@@ -56,22 +56,13 @@
    "left": 54
   },
   {
-   "name": "larpcity",
-   "initials": "LA",
-   "score": 91,
-   "x": 91,
-   "leader": false,
-   "a": 66,
-   "left": 60
-  },
-  {
    "name": "vodka-rdna",
    "initials": "VO",
    "score": 92.1,
    "x": 92.1,
    "leader": false,
-   "a": 72,
-   "left": 66
+   "a": 66,
+   "left": 60
   },
   {
    "name": "vodka",
@@ -79,14 +70,23 @@
    "score": 93.4,
    "x": 93.4,
    "leader": false,
+   "a": 72,
+   "left": 66
+  },
+  {
+   "name": "victory-bogdy",
+   "initials": "VI",
+   "score": 93.6,
+   "x": 93.6,
+   "leader": false,
    "a": 78,
    "left": 72
   },
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.9,
-   "x": 93.9,
+   "score": 93.7,
+   "x": 93.7,
    "leader": false,
    "a": 84,
    "left": 78
