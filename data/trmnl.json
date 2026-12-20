@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T00:52:31.684Z",
+ "updated": "2026-12-20T01:52:24.510Z",
  "score": 96.9,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 94.7,
- "testers": 3108,
+ "testers": 3116,
  "builds": 12,
  "milestones": [
   {
@@ -58,26 +58,26 @@
   {
    "name": "vodka-rdna",
    "initials": "VO",
-   "score": 92.1,
-   "x": 92.1,
+   "score": 92.4,
+   "x": 92.4,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "vodka",
-   "initials": "VO",
-   "score": 93.4,
-   "x": 93.4,
+   "name": "victory-bogdy",
+   "initials": "VI",
+   "score": 93.2,
+   "x": 93.2,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 93.6,
-   "x": 93.6,
+   "name": "vodka",
+   "initials": "VO",
+   "score": 93.5,
+   "x": 93.5,
    "leader": false,
    "a": 78,
    "left": 72
