@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T10:52:31.902Z",
+ "updated": "2026-12-21T11:52:32.276Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 94.8,
- "testers": 3226,
+ "top3": 94.9,
+ "testers": 3228,
  "builds": 15,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 92.1,
-   "x": 92.1,
+   "score": 92,
+   "x": 92,
    "leader": false,
    "a": 60,
    "left": 54
@@ -85,8 +85,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 93.8,
-   "x": 93.8,
+   "score": 94.1,
+   "x": 94.1,
    "leader": false,
    "a": 84,
    "left": 78
