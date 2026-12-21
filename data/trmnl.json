@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T21:52:09.328Z",
+ "updated": "2026-12-21T22:52:27.242Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.1,
- "testers": 3276,
- "builds": 16,
+ "top3": 95.5,
+ "testers": 3278,
+ "builds": 15,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "DarlingLucia",
-   "initials": "DA",
-   "score": 92.5,
-   "x": 92.5,
+   "name": "larp-amd",
+   "initials": "LA",
+   "score": 90.4,
+   "x": 90.4,
    "leader": false,
    "a": 60,
    "left": 54
@@ -85,8 +85,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 94.3,
-   "x": 94.3,
+   "score": 95.4,
+   "x": 95.4,
    "leader": false,
    "a": 84,
    "left": 78
