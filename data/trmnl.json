@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T15:52:26.526Z",
+ "updated": "2026-12-21T16:52:31.490Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 94.8,
- "testers": 3244,
+ "testers": 3247,
  "builds": 16,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.1,
-   "x": 93.1,
+   "score": 93,
+   "x": 93,
    "leader": false,
    "a": 66,
    "left": 60
