@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T03:52:12.513Z",
+ "updated": "2026-12-21T04:52:08.282Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95,
- "testers": 3210,
+ "testers": 3211,
  "builds": 13,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 91.4,
-   "x": 91.4,
+   "score": 91.8,
+   "x": 91.8,
    "leader": false,
    "a": 60,
    "left": 54
