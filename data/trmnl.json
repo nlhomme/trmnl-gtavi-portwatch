@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T11:52:24.367Z",
+ "updated": "2026-12-22T12:52:07.566Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.6,
- "testers": 3326,
- "builds": 13,
+ "testers": 3331,
+ "builds": 10,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "larp-amd",
-   "initials": "LA",
-   "score": 90.2,
-   "x": 90.2,
+   "name": "ReVive",
+   "initials": "RE",
+   "score": 87.6,
+   "x": 87.6,
    "leader": false,
    "a": 60,
    "left": 54
