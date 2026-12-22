@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T18:52:32.327Z",
+ "updated": "2026-12-22T19:52:31.290Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.7,
- "testers": 3356,
+ "top3": 95.8,
+ "testers": 3359,
  "builds": 9,
  "milestones": [
   {
@@ -76,8 +76,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 94.1,
-   "x": 94.1,
+   "score": 94.4,
+   "x": 94.4,
    "leader": false,
    "a": 78,
    "left": 72
