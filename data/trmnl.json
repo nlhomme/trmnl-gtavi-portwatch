@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T14:52:12.344Z",
+ "updated": "2026-12-22T15:52:30.142Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.8,
- "testers": 3340,
+ "top3": 95.7,
+ "testers": 3346,
  "builds": 9,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "ReVive",
    "initials": "RE",
-   "score": 87.7,
-   "x": 87.7,
+   "score": 87.6,
+   "x": 87.6,
    "leader": false,
    "a": 60,
    "left": 54
@@ -85,8 +85,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 96,
-   "x": 96,
+   "score": 95.8,
+   "x": 95.8,
    "leader": false,
    "a": 84,
    "left": 78
