@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T15:52:30.142Z",
+ "updated": "2026-12-22T16:52:10.019Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.7,
- "testers": 3346,
+ "testers": 3350,
  "builds": 9,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "ReVive",
    "initials": "RE",
-   "score": 87.6,
-   "x": 87.6,
+   "score": 88.5,
+   "x": 88.5,
    "leader": false,
    "a": 60,
    "left": 54
