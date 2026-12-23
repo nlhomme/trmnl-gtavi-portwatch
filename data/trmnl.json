@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T00:52:31.961Z",
+ "updated": "2026-12-23T01:52:10.330Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.4,
- "testers": 3383,
+ "testers": 3387,
  "builds": 10,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "ReVive",
    "initials": "RE",
-   "score": 88.3,
-   "x": 88.3,
+   "score": 88.5,
+   "x": 88.5,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "vodka",
    "initials": "VO",
-   "score": 94,
-   "x": 94,
+   "score": 94.1,
+   "x": 94.1,
    "leader": false,
    "a": 72,
    "left": 66
