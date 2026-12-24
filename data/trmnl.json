@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T16:22:12.175Z",
+ "updated": "2026-12-24T16:37:27.159Z",
  "score": 97.5,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.4,
- "testers": 3458,
+ "top3": 95.5,
+ "testers": 3461,
  "builds": 12,
  "milestones": [
   {
@@ -67,8 +67,8 @@
   {
    "name": "tequila",
    "initials": "TE",
-   "score": 91.4,
-   "x": 91.4,
+   "score": 91.5,
+   "x": 91.5,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.6,
-   "x": 93.6,
+   "score": 93.7,
+   "x": 93.7,
    "leader": false,
    "a": 78,
    "left": 72
