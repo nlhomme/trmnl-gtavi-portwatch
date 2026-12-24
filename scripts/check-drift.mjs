@@ -14,10 +14,10 @@ const get = async (path) => {
 const community = JSON.parse(await get('data/community.json'));
 const tracker = JSON.parse(await get('data/tracker.json'));
 const pinned = JSON.parse(await get('data/pinned.json'));
-// ponytail: lab-engine.js imports its sibling modules, so the three files go to a temp dir (as ES modules) and are imported from there.
+// ponytail: lab-engine.js imports its sibling modules (lab-hardware.js, which imports lab-hardware-catalog.js, and scoring.js), so they all go to a temp dir (as ES modules) and are imported from there.
 const dir = mkdtempSync(join(tmpdir(), 'portwatch-'));
 writeFileSync(join(dir, 'package.json'), '{"type":"module"}');
-for (const f of ['lab-engine', 'lab-hardware', 'scoring']) writeFileSync(join(dir, `${f}.js`), await get(`assets/js/${f}.js`));
+for (const f of ['lab-engine', 'lab-hardware', 'lab-hardware-catalog', 'scoring']) writeFileSync(join(dir, `${f}.js`), await get(`assets/js/${f}.js`));
 const engine = await import(pathToFileURL(join(dir, 'lab-engine.js')));
 const scoring = await import(pathToFileURL(join(dir, 'scoring.js')));
 const ours = JSON.parse(readFileSync(new URL('../data/trmnl.json', import.meta.url)));
