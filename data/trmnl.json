@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T17:52:32.119Z",
+ "updated": "2026-12-24T18:52:17.280Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.3,
- "testers": 3467,
- "builds": 12,
+ "testers": 3470,
+ "builds": 11,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "vodka-rdna",
-   "initials": "VO",
-   "score": 90.8,
-   "x": 90.8,
+   "name": "Kelvaroq",
+   "initials": "KE",
+   "score": 87,
+   "x": 87,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,17 +58,17 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 90.8,
-   "x": 90.8,
+   "score": 90.5,
+   "x": 90.5,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "tequila",
-   "initials": "TE",
-   "score": 92,
-   "x": 92,
+   "name": "vodka-rdna",
+   "initials": "VO",
+   "score": 90.8,
+   "x": 90.8,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.5,
-   "x": 93.5,
+   "score": 93.6,
+   "x": 93.6,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 95.2,
-   "x": 95.2,
+   "score": 95,
+   "x": 95,
    "leader": false,
    "a": 84,
    "left": 78
@@ -103,7 +103,7 @@
  ],
  "pinned": {
   "name": "nullish",
-  "text": "hello! i'm nullishcat, or nullish for short. you might know me from the server as the main admin (or from somewhere else 🤐) but now i am also a dev for the site ^^ we've already made some big…",
-  "updated": "2026-12-17T02:53:00Z"
+  "text": "merry christmas and happy holidays ! 🎄🎄 🧑‍🎄🧑‍🎄",
+  "updated": "2026-12-24T18:30:00Z"
  }
 }
