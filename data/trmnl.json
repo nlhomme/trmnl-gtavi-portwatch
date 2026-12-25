@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T12:52:31.408Z",
+ "updated": "2026-12-25T13:52:26.921Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.3,
- "testers": 3508,
+ "top3": 95.2,
+ "testers": 3511,
  "builds": 11,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 90.4,
-   "x": 90.4,
+   "score": 90.2,
+   "x": 90.2,
    "leader": false,
    "a": 66,
    "left": 60
@@ -76,8 +76,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.6,
-   "x": 93.6,
+   "score": 93.1,
+   "x": 93.1,
    "leader": false,
    "a": 78,
    "left": 72
