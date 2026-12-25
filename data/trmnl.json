@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T19:52:34.208Z",
+ "updated": "2026-12-25T20:37:33.980Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.2,
- "testers": 3536,
+ "top3": 95.1,
+ "testers": 3539,
  "builds": 12,
  "milestones": [
   {
@@ -58,8 +58,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 92.5,
-   "x": 92.5,
+   "score": 92.3,
+   "x": 92.3,
    "leader": false,
    "a": 66,
    "left": 60
@@ -76,8 +76,8 @@
   {
    "name": "coroq",
    "initials": "CO",
-   "score": 93.3,
-   "x": 93.3,
+   "score": 93.1,
+   "x": 93.1,
    "leader": false,
    "a": 78,
    "left": 72
