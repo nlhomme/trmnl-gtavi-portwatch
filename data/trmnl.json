@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T01:52:05.729Z",
+ "updated": "2026-12-25T02:52:32.588Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.3,
- "testers": 3499,
- "builds": 12,
+ "testers": 3495,
+ "builds": 11,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "coroq",
-   "initials": "CO",
-   "score": 88.5,
-   "x": 88.5,
+   "name": "LarpCity",
+   "initials": "LA",
+   "score": 86.8,
+   "x": 86.8,
    "leader": false,
    "a": 60,
    "left": 54
@@ -76,8 +76,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.6,
-   "x": 93.6,
+   "score": 93.5,
+   "x": 93.5,
    "leader": false,
    "a": 78,
    "left": 72
