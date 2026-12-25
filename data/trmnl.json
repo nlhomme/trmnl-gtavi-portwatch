@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T03:52:29.950Z",
+ "updated": "2026-12-25T04:52:05.065Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.1,
- "testers": 3498,
+ "testers": 3502,
  "builds": 10,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "LarpCity",
    "initials": "LA",
-   "score": 86.7,
-   "x": 86.7,
+   "score": 86.6,
+   "x": 86.6,
    "leader": false,
    "a": 60,
    "left": 54
