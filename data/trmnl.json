@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T15:52:34.005Z",
+ "updated": "2026-12-25T16:52:34.471Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.1,
- "testers": 3514,
+ "top3": 95.2,
+ "testers": 3519,
  "builds": 11,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "clancy-larp",
    "initials": "CL",
-   "score": 87.7,
-   "x": 87.7,
+   "score": 87.8,
+   "x": 87.8,
    "leader": false,
    "a": 60,
    "left": 54
@@ -67,8 +67,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 92.8,
-   "x": 92.8,
+   "score": 92.9,
+   "x": 92.9,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "coroq",
    "initials": "CO",
-   "score": 93,
-   "x": 93,
+   "score": 93.2,
+   "x": 93.2,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 95.2,
-   "x": 95.2,
+   "score": 95.1,
+   "x": 95.1,
    "leader": false,
    "a": 84,
    "left": 78
