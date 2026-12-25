@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T05:52:08.361Z",
+ "updated": "2026-12-25T06:52:32.401Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95,
+ "top3": 95.1,
  "testers": 3505,
  "builds": 10,
  "milestones": [
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "LarpCity",
-   "initials": "LA",
-   "score": 86.5,
-   "x": 86.5,
+   "name": "clancy-larp",
+   "initials": "CL",
+   "score": 86.9,
+   "x": 86.9,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,8 +58,8 @@
   {
    "name": "DarlingLucia",
    "initials": "DA",
-   "score": 90.4,
-   "x": 90.4,
+   "score": 90.5,
+   "x": 90.5,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "vodka-rdna",
    "initials": "VO",
-   "score": 90.6,
-   "x": 90.6,
+   "score": 90.8,
+   "x": 90.8,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.4,
-   "x": 93.4,
+   "score": 93.5,
+   "x": 93.5,
    "leader": false,
    "a": 78,
    "left": 72
