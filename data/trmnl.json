@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T22:52:17.367Z",
+ "updated": "2026-12-24T23:52:19.505Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.2,
- "testers": 3487,
+ "top3": 95.3,
+ "testers": 3493,
  "builds": 11,
  "milestones": [
   {
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "Kelvaroq",
-   "initials": "KE",
-   "score": 87,
-   "x": 87,
+   "name": "LarpCity",
+   "initials": "LA",
+   "score": 86.8,
+   "x": 86.8,
    "leader": false,
    "a": 60,
    "left": 54
@@ -76,8 +76,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 93.2,
-   "x": 93.2,
+   "score": 93.5,
+   "x": 93.5,
    "leader": false,
    "a": 78,
    "left": 72
