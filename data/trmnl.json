@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T16:52:34.471Z",
+ "updated": "2026-12-25T17:52:29.139Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.2,
- "testers": 3519,
- "builds": 11,
+ "top3": 96.4,
+ "testers": 3524,
+ "builds": 12,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,22 +47,13 @@
  ],
  "markers": [
   {
-   "name": "clancy-larp",
-   "initials": "CL",
-   "score": 87.8,
-   "x": 87.8,
-   "leader": false,
-   "a": 60,
-   "left": 54
-  },
-  {
    "name": "vodka-rdna",
    "initials": "VO",
    "score": 90.8,
    "x": 90.8,
    "leader": false,
-   "a": 66,
-   "left": 60
+   "a": 60,
+   "left": 54
   },
   {
    "name": "larp-more-better",
@@ -70,26 +61,26 @@
    "score": 92.9,
    "x": 92.9,
    "leader": false,
-   "a": 72,
-   "left": 66
+   "a": 66,
+   "left": 60
   },
   {
    "name": "coroq",
    "initials": "CO",
-   "score": 93.2,
-   "x": 93.2,
+   "score": 93.4,
+   "x": 93.4,
    "leader": false,
-   "a": 78,
-   "left": 72
+   "a": 72,
+   "left": 66
   },
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 95.1,
-   "x": 95.1,
+   "score": 94.8,
+   "x": 94.8,
    "leader": false,
-   "a": 84,
-   "left": 78
+   "a": 78,
+   "left": 72
   },
   {
    "name": "PengVIn",
@@ -97,6 +88,15 @@
    "score": 97.2,
    "x": 97.2,
    "leader": true,
+   "a": 84,
+   "left": 78
+  },
+  {
+   "name": "Darner",
+   "initials": "DA",
+   "score": 97.2,
+   "x": 97.2,
+   "leader": false,
    "a": 90,
    "left": 84
   }
