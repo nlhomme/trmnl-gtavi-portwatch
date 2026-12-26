@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T06:52:32.008Z",
+ "updated": "2026-12-26T07:52:10.362Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.6,
- "testers": 1839,
+ "top3": 95.7,
+ "testers": 1843,
  "builds": 11,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 92.4,
-   "x": 92.4,
+   "score": 92.6,
+   "x": 92.6,
    "leader": false,
    "a": 60,
    "left": 54
@@ -65,17 +65,17 @@
    "left": 60
   },
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 94.6,
-   "x": 94.6,
+   "name": "Suspect",
+   "initials": "SU",
+   "score": 93.9,
+   "x": 93.9,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "Suspect",
-   "initials": "SU",
+   "name": "victory-bogdy",
+   "initials": "VI",
    "score": 94.6,
    "x": 94.6,
    "leader": false,
@@ -85,8 +85,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 95,
-   "x": 95,
+   "score": 95.3,
+   "x": 95.3,
    "leader": false,
    "a": 84,
    "left": 78
