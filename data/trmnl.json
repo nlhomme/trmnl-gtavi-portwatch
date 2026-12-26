@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T05:52:31.520Z",
+ "updated": "2026-12-26T06:37:31.680Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 95.5,
- "testers": 1837,
+ "top3": 95.6,
+ "testers": 1839,
  "builds": 11,
  "milestones": [
   {
@@ -58,11 +58,20 @@
   {
    "name": "coroq",
    "initials": "CO",
-   "score": 93.3,
-   "x": 93.3,
+   "score": 93.5,
+   "x": 93.5,
    "leader": false,
    "a": 66,
    "left": 60
+  },
+  {
+   "name": "Suspect",
+   "initials": "SU",
+   "score": 94.5,
+   "x": 94.5,
+   "leader": false,
+   "a": 72,
+   "left": 66
   },
   {
    "name": "victory-bogdy",
@@ -70,23 +79,14 @@
    "score": 94.6,
    "x": 94.6,
    "leader": false,
-   "a": 72,
-   "left": 66
-  },
-  {
-   "name": "larp-more-better",
-   "initials": "LA",
-   "score": 94.7,
-   "x": 94.7,
-   "leader": false,
    "a": 78,
    "left": 72
   },
   {
-   "name": "Suspect",
-   "initials": "SU",
-   "score": 94.7,
-   "x": 94.7,
+   "name": "larp-more-better",
+   "initials": "LA",
+   "score": 95,
+   "x": 95,
    "leader": false,
    "a": 84,
    "left": 78
