@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T23:52:25.002Z",
+ "updated": "2026-12-27T00:52:06.838Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.4,
- "testers": 1817,
+ "testers": 1813,
  "builds": 11,
  "milestones": [
   {
@@ -47,19 +47,19 @@
  ],
  "markers": [
   {
-   "name": "coroq",
-   "initials": "CO",
-   "score": 92.7,
-   "x": 92.7,
+   "name": "tequila",
+   "initials": "TE",
+   "score": 92,
+   "x": 92,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "tequila",
-   "initials": "TE",
-   "score": 92.9,
-   "x": 92.9,
+   "name": "coroq",
+   "initials": "CO",
+   "score": 92.8,
+   "x": 92.8,
    "leader": false,
    "a": 66,
    "left": 60
@@ -85,8 +85,8 @@
   {
    "name": "victory-bogdy",
    "initials": "VI",
-   "score": 94.6,
-   "x": 94.6,
+   "score": 94.7,
+   "x": 94.7,
    "leader": false,
    "a": 84,
    "left": 78
