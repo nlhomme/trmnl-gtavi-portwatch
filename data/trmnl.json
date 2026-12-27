@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:52:06.838Z",
+ "updated": "2026-12-27T01:22:32.721Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
@@ -47,19 +47,19 @@
  ],
  "markers": [
   {
-   "name": "tequila",
-   "initials": "TE",
-   "score": 92,
-   "x": 92,
+   "name": "coroq",
+   "initials": "CO",
+   "score": 92.8,
+   "x": 92.8,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "coroq",
-   "initials": "CO",
-   "score": 92.8,
-   "x": 92.8,
+   "name": "tequila",
+   "initials": "TE",
+   "score": 92.9,
+   "x": 92.9,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "Suspect",
    "initials": "SU",
-   "score": 93,
-   "x": 93,
+   "score": 93.1,
+   "x": 93.1,
    "leader": false,
    "a": 72,
    "left": 66
