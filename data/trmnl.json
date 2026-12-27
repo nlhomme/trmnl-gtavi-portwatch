@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T08:52:31.977Z",
+ "updated": "2026-12-27T09:52:14.810Z",
  "score": 97.2,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.3,
- "testers": 1826,
- "builds": 10,
+ "testers": 1827,
+ "builds": 11,
  "milestones": [
   {
    "label": "Exe runs",
@@ -47,37 +47,37 @@
  ],
  "markers": [
   {
-   "name": "coroq",
-   "initials": "CO",
-   "score": 92.8,
-   "x": 92.8,
+   "name": "Darner",
+   "initials": "DA",
+   "score": 93.1,
+   "x": 93.1,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "tequila",
-   "initials": "TE",
-   "score": 93.4,
-   "x": 93.4,
+   "name": "vodka-continued",
+   "initials": "VO",
+   "score": 93.3,
+   "x": 93.3,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "larp-more-better",
-   "initials": "LA",
-   "score": 94.1,
-   "x": 94.1,
+   "name": "victory-bogdy",
+   "initials": "VI",
+   "score": 93.7,
+   "x": 93.7,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 94.3,
-   "x": 94.3,
+   "name": "larp-more-better",
+   "initials": "LA",
+   "score": 94.2,
+   "x": 94.2,
    "leader": false,
    "a": 78,
    "left": 72
