@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T14:37:20.701Z",
+ "updated": "2026-12-27T14:52:32.054Z",
  "score": 96.4,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 95.9,
- "testers": 1810,
+ "testers": 1812,
  "builds": 11,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "tequila",
    "initials": "TE",
-   "score": 93,
-   "x": 93,
+   "score": 93.4,
+   "x": 93.4,
    "leader": false,
    "a": 60,
    "left": 54
