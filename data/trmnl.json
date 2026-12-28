@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T19:52:07.687Z",
+ "updated": "2026-12-28T20:52:15.552Z",
  "score": 96.4,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 96.4,
- "testers": 1841,
+ "top3": 96.2,
+ "testers": 1847,
  "builds": 12,
  "milestones": [
   {
@@ -74,20 +74,20 @@
    "left": 66
   },
   {
+   "name": "Suspect",
+   "initials": "SU",
+   "score": 95.9,
+   "x": 95.9,
+   "leader": false,
+   "a": 78,
+   "left": 72
+  },
+  {
    "name": "PengVIn",
    "initials": "PE",
    "score": 96.4,
    "x": 96.4,
    "leader": true,
-   "a": 78,
-   "left": 72
-  },
-  {
-   "name": "Suspect",
-   "initials": "SU",
-   "score": 96.4,
-   "x": 96.4,
-   "leader": false,
    "a": 84,
    "left": 78
   },
@@ -103,7 +103,7 @@
  ],
  "pinned": {
   "name": "4lwayz",
-  "text": "The multiplayer server browser is live! Every server from FasterMP, VI:MP, AmericasM, SixM and LeonidaMP in one list, with live player counts. Find one that fits and hit Join. Run a server? Claim it…",
+  "text": "The multiplayer server browser is live! Every server from FasterMP, VI:MP, AmericasM and LeonidaMP in one list, with live player counts. Find one that fits and hit Join. Run a server? Claim it and…",
   "updated": "2026-12-28T17:01:39Z"
  }
 }
