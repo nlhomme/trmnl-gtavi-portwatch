@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T08:52:27.930Z",
+ "updated": "2026-12-28T09:52:17.773Z",
  "score": 96.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 96.4,
- "testers": 1811,
+ "top3": 96.3,
+ "testers": 1810,
  "builds": 11,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 93.8,
-   "x": 93.8,
+   "score": 94,
+   "x": 94,
    "leader": false,
    "a": 60,
    "left": 54
@@ -58,8 +58,8 @@
   {
    "name": "tequila",
    "initials": "TE",
-   "score": 94.9,
-   "x": 94.9,
+   "score": 94.1,
+   "x": 94.1,
    "leader": false,
    "a": 66,
    "left": 60
@@ -67,8 +67,8 @@
   {
    "name": "larp-more-better",
    "initials": "LA",
-   "score": 95,
-   "x": 95,
+   "score": 94.9,
+   "x": 94.9,
    "leader": false,
    "a": 72,
    "left": 66
@@ -76,8 +76,8 @@
   {
    "name": "vodka-continued",
    "initials": "VO",
-   "score": 96.3,
-   "x": 96.3,
+   "score": 96,
+   "x": 96,
    "leader": false,
    "a": 78,
    "left": 72
