@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T20:52:15.552Z",
+ "updated": "2026-12-28T21:52:18.442Z",
  "score": 96.4,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 96.2,
- "testers": 1847,
+ "testers": 1850,
  "builds": 12,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 94.4,
-   "x": 94.4,
+   "score": 94.7,
+   "x": 94.7,
    "leader": false,
    "a": 60,
    "left": 54
@@ -76,8 +76,8 @@
   {
    "name": "Suspect",
    "initials": "SU",
-   "score": 95.9,
-   "x": 95.9,
+   "score": 95.8,
+   "x": 95.8,
    "leader": false,
    "a": 78,
    "left": 72
