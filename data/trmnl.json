@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T14:52:13.540Z",
- "score": 96.8,
+ "updated": "2026-12-28T15:52:12.158Z",
+ "score": 97.1,
  "leader": "Suspect",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 96.6,
- "testers": 1804,
+ "top3": 96.7,
+ "testers": 1809,
  "builds": 11,
  "milestones": [
   {
@@ -49,8 +49,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 94.5,
-   "x": 94.5,
+   "score": 94.6,
+   "x": 94.6,
    "leader": false,
    "a": 60,
    "left": 54
@@ -85,8 +85,8 @@
   {
    "name": "tequila",
    "initials": "TE",
-   "score": 96.5,
-   "x": 96.5,
+   "score": 96.7,
+   "x": 96.7,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "Suspect",
    "initials": "SU",
-   "score": 96.8,
-   "x": 96.8,
+   "score": 97.1,
+   "x": 97.1,
    "leader": true,
    "a": 90,
    "left": 84
