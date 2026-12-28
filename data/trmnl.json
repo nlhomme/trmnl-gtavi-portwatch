@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T07:52:05.596Z",
+ "updated": "2026-12-28T08:52:27.930Z",
  "score": 96.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 96.3,
+ "top3": 96.4,
  "testers": 1811,
  "builds": 11,
  "milestones": [
@@ -47,10 +47,10 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 93.7,
-   "x": 93.7,
+   "name": "Darner",
+   "initials": "DA",
+   "score": 93.8,
+   "x": 93.8,
    "leader": false,
    "a": 60,
    "left": 54
@@ -76,8 +76,8 @@
   {
    "name": "vodka-continued",
    "initials": "VO",
-   "score": 96,
-   "x": 96,
+   "score": 96.3,
+   "x": 96.3,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "Suspect",
    "initials": "SU",
-   "score": 96.2,
-   "x": 96.2,
+   "score": 96.4,
+   "x": 96.4,
    "leader": false,
    "a": 84,
    "left": 78
