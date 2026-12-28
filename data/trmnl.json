@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T16:52:31.039Z",
+ "updated": "2026-12-28T17:52:16.873Z",
  "score": 96.5,
  "leader": "Suspect",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 96.4,
- "testers": 1818,
+ "top3": 96.3,
+ "testers": 1828,
  "builds": 11,
  "milestones": [
   {
@@ -76,8 +76,8 @@
   {
    "name": "tequila",
    "initials": "TE",
-   "score": 96.3,
-   "x": 96.3,
+   "score": 96.1,
+   "x": 96.1,
    "leader": false,
    "a": 78,
    "left": 72
@@ -102,8 +102,8 @@
   }
  ],
  "pinned": {
-  "name": "nullish",
-  "text": "merry christmas and happy holidays ! 🎄🎄 🧑‍🎄🧑‍🎄",
-  "updated": "2026-12-24T18:30:00Z"
+  "name": "4lwayz",
+  "text": "The multiplayer server browser is live! Every server from FasterMP, VI:MP, AmericasM, SixM and LeonidaMP in one list, with live player counts. Find one that fits and hit Join. Run a server? Claim it…",
+  "updated": "2026-12-28T17:01:39Z"
  }
 }
