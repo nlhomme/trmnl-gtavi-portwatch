@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T12:52:14.426Z",
- "score": 96.6,
- "leader": "PengVIn",
+ "updated": "2026-12-28T13:52:32.284Z",
+ "score": 96.5,
+ "leader": "Suspect",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 96.2,
- "testers": 1805,
+ "top3": 96.4,
+ "testers": 1804,
  "builds": 11,
  "milestones": [
   {
@@ -47,31 +47,22 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 93.7,
-   "x": 93.7,
+   "name": "Darner",
+   "initials": "DA",
+   "score": 94.5,
+   "x": 94.5,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "Darner",
-   "initials": "DA",
-   "score": 94.2,
-   "x": 94.2,
+   "name": "larp-more-better",
+   "initials": "LA",
+   "score": 95.3,
+   "x": 95.3,
    "leader": false,
    "a": 66,
    "left": 60
-  },
-  {
-   "name": "larp-more-better",
-   "initials": "LA",
-   "score": 95.4,
-   "x": 95.4,
-   "leader": false,
-   "a": 72,
-   "left": 66
   },
   {
    "name": "vodka-continued",
@@ -79,23 +70,32 @@
    "score": 95.7,
    "x": 95.7,
    "leader": false,
+   "a": 72,
+   "left": 66
+  },
+  {
+   "name": "PengVIn",
+   "initials": "PE",
+   "score": 96.3,
+   "x": 96.3,
+   "leader": false,
    "a": 78,
    "left": 72
   },
   {
-   "name": "Suspect",
-   "initials": "SU",
-   "score": 96.3,
-   "x": 96.3,
+   "name": "tequila",
+   "initials": "TE",
+   "score": 96.4,
+   "x": 96.4,
    "leader": false,
    "a": 84,
    "left": 78
   },
   {
-   "name": "PengVIn",
-   "initials": "PE",
-   "score": 96.6,
-   "x": 96.6,
+   "name": "Suspect",
+   "initials": "SU",
+   "score": 96.5,
+   "x": 96.5,
    "leader": true,
    "a": 90,
    "left": 84
