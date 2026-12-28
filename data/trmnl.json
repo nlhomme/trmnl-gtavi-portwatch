@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T09:52:17.773Z",
+ "updated": "2026-12-28T10:22:12.655Z",
  "score": 96.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 96.3,
+ "top3": 96.2,
  "testers": 1810,
  "builds": 11,
  "milestones": [
@@ -58,8 +58,8 @@
   {
    "name": "tequila",
    "initials": "TE",
-   "score": 94.1,
-   "x": 94.1,
+   "score": 94.2,
+   "x": 94.2,
    "leader": false,
    "a": 66,
    "left": 60
@@ -76,8 +76,8 @@
   {
    "name": "vodka-continued",
    "initials": "VO",
-   "score": 96,
-   "x": 96,
+   "score": 95.7,
+   "x": 95.7,
    "leader": false,
    "a": 78,
    "left": 72
