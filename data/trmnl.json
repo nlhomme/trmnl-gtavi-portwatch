@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T05:37:33.024Z",
+ "updated": "2026-12-29T05:52:32.265Z",
  "score": 96.4,
  "leader": "Suspect",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 96.1,
- "testers": 1874,
+ "testers": 1875,
  "builds": 13,
  "milestones": [
   {
