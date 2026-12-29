@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:52:28.210Z",
+ "updated": "2026-12-29T11:37:25.147Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
@@ -47,8 +47,8 @@
  ],
  "markers": [
   {
-   "name": "Darner",
-   "initials": "DA",
+   "name": "victory-bogdy",
+   "initials": "VI",
    "score": 96.2,
    "x": 96.2,
    "leader": false,
@@ -56,10 +56,10 @@
    "left": 54
   },
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 96.5,
-   "x": 96.5,
+   "name": "Darner",
+   "initials": "DA",
+   "score": 96.2,
+   "x": 96.2,
    "leader": false,
    "a": 66,
    "left": 60
