@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T02:52:31.912Z",
+ "updated": "2026-12-30T03:52:22.186Z",
  "score": 98.3,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 97.4,
- "testers": 1810,
+ "top3": 97.5,
+ "testers": 1812,
  "builds": 9,
  "milestones": [
   {
@@ -85,8 +85,8 @@
   {
    "name": "Suspect",
    "initials": "SU",
-   "score": 97.1,
-   "x": 97.1,
+   "score": 97.3,
+   "x": 97.3,
    "leader": false,
    "a": 84,
    "left": 78
