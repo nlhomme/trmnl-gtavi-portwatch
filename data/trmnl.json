@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T18:52:31.254Z",
+ "updated": "2026-12-30T19:52:30.507Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 97.7,
- "testers": 1716,
+ "top3": 97.8,
+ "testers": 1708,
  "builds": 9,
  "milestones": [
   {
@@ -76,8 +76,8 @@
   {
    "name": "Darner",
    "initials": "DA",
-   "score": 96.9,
-   "x": 96.9,
+   "score": 97.2,
+   "x": 97.2,
    "leader": false,
    "a": 78,
    "left": 72
