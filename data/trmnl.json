@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T01:52:30.609Z",
+ "updated": "2026-12-31T02:52:29.424Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 97.6,
- "testers": 1665,
+ "testers": 1662,
  "builds": 9,
  "milestones": [
   {
@@ -47,17 +47,17 @@
  ],
  "markers": [
   {
-   "name": "larp-more-better",
-   "initials": "LA",
-   "score": 96.5,
-   "x": 96.5,
+   "name": "mandy",
+   "initials": "MA",
+   "score": 96.4,
+   "x": 96.4,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "Darner",
-   "initials": "DA",
+   "name": "larp-more-better",
+   "initials": "LA",
    "score": 96.5,
    "x": 96.5,
    "leader": false,
@@ -65,19 +65,19 @@
    "left": 60
   },
   {
-   "name": "vodka-continued",
-   "initials": "VO",
-   "score": 96.9,
-   "x": 96.9,
+   "name": "Darner",
+   "initials": "DA",
+   "score": 96.5,
+   "x": 96.5,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "mandy",
-   "initials": "MA",
-   "score": 97,
-   "x": 97,
+   "name": "vodka-continued",
+   "initials": "VO",
+   "score": 96.9,
+   "x": 96.9,
    "leader": false,
    "a": 78,
    "left": 72
@@ -102,8 +102,8 @@
   }
  ],
  "pinned": {
-  "name": "4lwayz",
-  "text": "The multiplayer server browser is live! Every server from FasterMP, VI:MP, AmericasM and LeonidaMP in one list, with live player counts. Find one that fits and hit Join. Run a server? Claim it and…",
-  "updated": "2026-12-28T17:01:39Z"
+  "name": "nullish",
+  "text": "happy new years (eve)! as you might've noticed, we've completely switched to [VIrage](github.com reports and now allow both series x/s! we're hoping this new change not only streamlines the testing…",
+  "updated": "2026-12-31T02:23:27Z"
  }
 }
