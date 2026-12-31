@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T12:52:04.763Z",
+ "updated": "2026-12-31T13:52:31.713Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 97.6,
- "testers": 1629,
+ "top3": 97.5,
+ "testers": 1627,
  "builds": 9,
  "milestones": [
   {
@@ -85,8 +85,8 @@
   {
    "name": "mandy",
    "initials": "MA",
-   "score": 97.2,
-   "x": 97.2,
+   "score": 96.9,
+   "x": 96.9,
    "leader": false,
    "a": 84,
    "left": 78
