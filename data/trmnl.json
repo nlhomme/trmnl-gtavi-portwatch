@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T23:52:04.430Z",
+ "updated": "2026-12-31T00:52:31.493Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 97.7,
- "testers": 1675,
+ "top3": 97.6,
+ "testers": 1670,
  "builds": 9,
  "milestones": [
   {
@@ -56,8 +56,8 @@
    "left": 54
   },
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
+   "name": "Darner",
+   "initials": "DA",
    "score": 96.5,
    "x": 96.5,
    "leader": false,
@@ -85,8 +85,8 @@
   {
    "name": "Suspect",
    "initials": "SU",
-   "score": 97.6,
-   "x": 97.6,
+   "score": 97.2,
+   "x": 97.2,
    "leader": false,
    "a": 84,
    "left": 78
