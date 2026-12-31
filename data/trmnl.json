@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T00:52:31.493Z",
+ "updated": "2026-12-31T01:37:32.014Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 97.6,
- "testers": 1670,
+ "testers": 1665,
  "builds": 9,
  "milestones": [
   {
@@ -65,19 +65,19 @@
    "left": 60
   },
   {
-   "name": "mandy",
-   "initials": "MA",
-   "score": 96.6,
-   "x": 96.6,
+   "name": "vodka-continued",
+   "initials": "VO",
+   "score": 96.9,
+   "x": 96.9,
    "leader": false,
    "a": 72,
    "left": 66
   },
   {
-   "name": "vodka-continued",
-   "initials": "VO",
-   "score": 96.9,
-   "x": 96.9,
+   "name": "mandy",
+   "initials": "MA",
+   "score": 97,
+   "x": 97,
    "leader": false,
    "a": 78,
    "left": 72
