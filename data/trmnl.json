@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T16:52:05.740Z",
+ "updated": "2027-01-01T17:52:30.894Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 97.7,
- "testers": 1495,
+ "testers": 1483,
  "builds": 9,
  "milestones": [
   {
@@ -56,17 +56,17 @@
    "left": 54
   },
   {
-   "name": "Darner",
-   "initials": "DA",
-   "score": 96.9,
-   "x": 96.9,
+   "name": "vodka-continued",
+   "initials": "VO",
+   "score": 97.2,
+   "x": 97.2,
    "leader": false,
    "a": 66,
    "left": 60
   },
   {
-   "name": "vodka-continued",
-   "initials": "VO",
+   "name": "Suspect",
+   "initials": "SU",
    "score": 97.2,
    "x": 97.2,
    "leader": false,
@@ -74,8 +74,8 @@
    "left": 66
   },
   {
-   "name": "Suspect",
-   "initials": "SU",
+   "name": "Darner",
+   "initials": "DA",
    "score": 97.2,
    "x": 97.2,
    "leader": false,
