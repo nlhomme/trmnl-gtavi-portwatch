@@ -6,11 +6,7 @@ import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-const get = async (path) => {
-  const res = await fetch(`https://portwatch-vi.xyz/${path}`);
-  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
-  return res.text();
-};
+import { get } from './fetch.mjs'; // retries transient network failures; see scripts/fetch.mjs
 const community = JSON.parse(await get('data/community.json'));
 const tracker = JSON.parse(await get('data/tracker.json'));
 const pinned = JSON.parse(await get('data/pinned.json'));
