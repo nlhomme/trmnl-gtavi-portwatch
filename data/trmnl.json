@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T07:52:22.049Z",
+ "updated": "2027-01-01T08:52:23.579Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 97.6,
- "testers": 1542,
+ "testers": 1539,
  "builds": 10,
  "milestones": [
   {
@@ -47,17 +47,17 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 96.5,
-   "x": 96.5,
+   "name": "Suspect",
+   "initials": "SU",
+   "score": 96.9,
+   "x": 96.9,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "Suspect",
-   "initials": "SU",
+   "name": "victory-bogdy",
+   "initials": "VI",
    "score": 96.9,
    "x": 96.9,
    "leader": false,
