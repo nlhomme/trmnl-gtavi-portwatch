@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:52:30.778Z",
+ "updated": "2026-12-31T23:52:09.235Z",
  "score": 98.3,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
@@ -47,17 +47,17 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
-   "score": 96.5,
-   "x": 96.5,
+   "name": "vodka-continued",
+   "initials": "VO",
+   "score": 96.9,
+   "x": 96.9,
    "leader": false,
    "a": 60,
    "left": 54
   },
   {
-   "name": "vodka-continued",
-   "initials": "VO",
+   "name": "Suspect",
+   "initials": "SU",
    "score": 96.9,
    "x": 96.9,
    "leader": false,
@@ -83,8 +83,8 @@
    "left": 72
   },
   {
-   "name": "Suspect",
-   "initials": "SU",
+   "name": "victory-bogdy",
+   "initials": "VI",
    "score": 97.2,
    "x": 97.2,
    "leader": false,
