@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T06:52:21.765Z",
- "score": 98.3,
+ "updated": "2027-01-01T07:52:22.049Z",
+ "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 97.5,
- "testers": 1543,
+ "top3": 97.6,
+ "testers": 1542,
  "builds": 10,
  "milestones": [
   {
@@ -94,8 +94,8 @@
   {
    "name": "PengVIn",
    "initials": "PE",
-   "score": 98.3,
-   "x": 98.3,
+   "score": 98.6,
+   "x": 98.6,
    "leader": true,
    "a": 90,
    "left": 84
