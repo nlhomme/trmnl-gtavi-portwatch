@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T20:52:31.272Z",
+ "updated": "2027-01-01T21:52:15.342Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 97.9,
- "testers": 1451,
+ "testers": 1439,
  "builds": 9,
  "milestones": [
   {
@@ -47,8 +47,8 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
+   "name": "larp-more-better",
+   "initials": "LA",
    "score": 96.5,
    "x": 96.5,
    "leader": false,
