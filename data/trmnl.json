@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T18:52:07.458Z",
+ "updated": "2027-01-01T19:52:06.080Z",
  "score": 98.6,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
- "top3": 97.7,
- "testers": 1473,
+ "top3": 97.9,
+ "testers": 1463,
  "builds": 9,
  "milestones": [
   {
@@ -76,8 +76,8 @@
   {
    "name": "Suspect",
    "initials": "SU",
-   "score": 97.2,
-   "x": 97.2,
+   "score": 97.6,
+   "x": 97.6,
    "leader": false,
    "a": 78,
    "left": 72
@@ -85,8 +85,8 @@
   {
    "name": "WingVIn",
    "initials": "WI",
-   "score": 97.2,
-   "x": 97.2,
+   "score": 97.6,
+   "x": 97.6,
    "leader": false,
    "a": 84,
    "left": 78
