@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T04:37:19.834Z",
+ "updated": "2027-01-02T04:52:31.518Z",
  "score": 98.3,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 97.8,
- "testers": 1400,
- "builds": 9,
+ "testers": 1399,
+ "builds": 10,
  "milestones": [
   {
    "label": "Exe runs",
