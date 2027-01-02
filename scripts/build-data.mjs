@@ -4,6 +4,7 @@
 //   https://portwatch-vi.xyz/data/pinned.json     the owner's pinned message (shown on Full and Half vertical, and on the X's Half horizontal)
 // TRMNL polls the small output instead of those files, which can go over TRMNL's polling size limit.
 import { writeFileSync } from 'node:fs';
+import { get } from './fetch.mjs'; // retries transient network failures; see scripts/fetch.mjs
 
 // Ranks Lab builds the way the site's homepage does (renderOverall/labViews in assets/js/app.js, modeCounts in
 // assets/js/lab-engine.js). Scores are already computed in community.json (`lab.score`), so nothing is re-scored here:
@@ -92,10 +93,5 @@ export function transform(community, tracker, pinned) {
   };
 }
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const get = async (path) => {
-    const res = await fetch(`https://portwatch-vi.xyz/${path}`);
-    if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
-    return res.json();
-  };
-  writeFileSync(new URL('../data/trmnl.json', import.meta.url), JSON.stringify(transform(await get('data/community.json'), await get('data/tracker.json'), await get('data/pinned.json')), null, 1) + '\n');
+  writeFileSync(new URL('../data/trmnl.json', import.meta.url), JSON.stringify(transform(await get('data/community.json', 'json'), await get('data/tracker.json', 'json'), await get('data/pinned.json', 'json')), null, 1) + '\n');
 }
