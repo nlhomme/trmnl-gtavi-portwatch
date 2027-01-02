@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T01:52:12.360Z",
- "score": 98.6,
+ "updated": "2027-01-02T02:52:04.493Z",
+ "score": 98.3,
  "leader": "PengVIn",
  "leader_reached_label": "Playable",
  "furthest_label": "Playable",
  "top3": 97.8,
- "testers": 1418,
+ "testers": 1412,
  "builds": 9,
  "milestones": [
   {
@@ -47,8 +47,8 @@
  ],
  "markers": [
   {
-   "name": "victory-bogdy",
-   "initials": "VI",
+   "name": "larp-more-better",
+   "initials": "LA",
    "score": 96.5,
    "x": 96.5,
    "leader": false,
@@ -85,8 +85,8 @@
   {
    "name": "WingVIn",
    "initials": "WI",
-   "score": 97.6,
-   "x": 97.6,
+   "score": 97.9,
+   "x": 97.9,
    "leader": false,
    "a": 84,
    "left": 78
@@ -94,8 +94,8 @@
   {
    "name": "PengVIn",
    "initials": "PE",
-   "score": 98.6,
-   "x": 98.6,
+   "score": 98.3,
+   "x": 98.3,
    "leader": true,
    "a": 90,
    "left": 84
